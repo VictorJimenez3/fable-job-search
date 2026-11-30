@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-11-30 22:49 UTC** · companies polled directly: **2479** (registry 2764) · jobs tracked: **96376** · new this run: **4404** · alerts this run: **5**_
+_Last run: **2026-11-30 23:27 UTC** · companies polled directly: **2479** (registry 2764) · jobs tracked: **96376** · new this run: **4404** · alerts this run: **5**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -141,8 +141,8 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 53  | 27d | Snowflake | [Information Systems Security Engineer ](https://jobs.ashbyhq.com/snowflake/808d3b05-081d-4eb6-a5dc-74448c3429e9) | US-VA-McLean | big_tech | unavailable | likely | [posting](https://jobs.ashbyhq.com/snowflake/808d3b05-081d-4eb6-a5dc-74448c3429e9) |
 | 53  | 27d | Roblox | [Software Engineer, Engine Productivity](https://jobright.ai/jobs/info/6aea37f9440b469a1c0abcd9?utm_campaign=Software%20Engineering&utm_source=1103) | San Mateo, CA, United States | big_tech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 53  | 27d | Microsoft | [Software Engineer IC2](https://apply.careers.microsoft.com/careers/job/1970393557050639) | Redmond, WA | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 53  | 27d | Apple | [Cellular Power Optimization Software Engineer - Wireless Technologies ](https://jobs.apple.com/en-us/details/200692894) | San Diego, CA | big_tech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 53  | 27d | Apple | [Cellular Power Optimization Software Engineer - Wireless Technologies ](https://jobs.apple.com/en-us/details/200692907) | San Diego, CA | big_tech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 53  | 28d | Apple | [Cellular Power Optimization Software Engineer - Wireless Technologies ](https://jobs.apple.com/en-us/details/200692894) | San Diego, CA | big_tech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 53  | 28d | Apple | [Cellular Power Optimization Software Engineer - Wireless Technologies ](https://jobs.apple.com/en-us/details/200692907) | San Diego, CA | big_tech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 53  | 28d | Microsoft | [Software Engineering IC2](https://go.vansh.nyc/19Q) | Redmond, WA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 53  | 28d | Amazon | [Software Development Engineer, SES](https://jobright.ai/jobs/info/6ae8ee95777c336eb6d67be3?utm_campaign=Software%20Engineering&utm_source=1103) | Seattle, WA, United States | big_tech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 52  | ? | Gundersen Health System | [Artificial Intelligence Software Engineer](https://gundersenhealth.wd5.myworkdayjobs.com/en-US/Gundersen/job/Wisconsin/Artificial-Intelligence-Software-Engineer_JR-32902) |  | healthtech | not classified as startup | no-history | [posting](https://gundersenhealth.wd5.myworkdayjobs.com/en-US/Gundersen/job/Wisconsin/Artificial-Intelligence-Software-Engineer_JR-32902) |
