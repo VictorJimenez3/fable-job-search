@@ -664,7 +664,7 @@ def test_social_companion_retries_an_existing_unpushed_social_commit_without_new
             return subprocess.CompletedProcess(command, 0, stdout="", stderr="")
         if command[:4] == ("git", "diff", "--cached", "--quiet"):
             return subprocess.CompletedProcess(command, 0, stdout="", stderr="")
-        if command[:3] == ("git", "diff", "--name-only"):
+        if command == ("git", "diff", "--name-only", "origin/main...HEAD"):
             return subprocess.CompletedProcess(command, 0, stdout="state/social.json\n", stderr="")
         if command[:3] == ("git", "push", "origin"):
             return subprocess.CompletedProcess(command, 0, stdout="", stderr="")

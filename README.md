@@ -94,6 +94,8 @@ optional research, tracker, and culture panels hydrate, so one stale state file
 does not blank the whole page. If a load fails, only the signed-in
 `VictorJimenez3` owner view receives a compact in-app developer notice with a
 retry action; it never sends an email or creates an issue automatically.
+Classic Jobs shows the last published crawl for the active lane and flags a
+delay when the data is over six hours old.
 The optional Google Sheets mirror is isolated from that boot path: if its OAuth
 grant or workbook read is unavailable, the backend keeps the dashboard usable
 and presents the tracker as disconnected until Google is reauthorized. Tracker
@@ -675,6 +677,9 @@ be verified using exact-account evidence or anonymously readable post content.
 The collector redacts unsafe links and emails, deduplicates post IDs, applies
 failure cooldowns, and shares a checkout lock with enrichment. Logs are in
 `~/.jobradar/logs/social.log`; account status is in `state/social.json`.
+The separate Codex Stories check reports verified employer links to its
+scheduled chat. The board uses public profile posts and the Notion feed.
+Use Pipeline’s manual-add form to save a verified Stories link on the platform.
 No cookies are copied and LinkedIn is not scraped. Other researched accounts
 stay disabled until their US technical job coverage and usable links are verified.
 

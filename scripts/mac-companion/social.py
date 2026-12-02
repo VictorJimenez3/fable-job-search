@@ -69,7 +69,9 @@ def _sync_before_collect(repo: Path, branch: str) -> bool:
 
 
 def _unpushed_paths(repo: Path, branch: str) -> list[str] | None:
-    diff = _run(repo, "git", "diff", "--name-only", f"origin/{branch}..HEAD", timeout=15)
+    # Upstream can update other state while we collect. Only paths changed by
+    # our local commits determine whether this is a social-only publication.
+    diff = _run(repo, "git", "diff", "--name-only", f"origin/{branch}...HEAD", timeout=15)
     if diff.returncode != 0:
         return None
     return [line for line in diff.stdout.splitlines() if line]

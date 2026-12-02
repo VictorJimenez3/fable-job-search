@@ -3950,3 +3950,18 @@ and stale-writer fencing. Preserve cloud delivery ownership and notification
 receipts to avoid duplicate alerts. A zero process exit does not establish
 collection, model inference or publication success; actual outcomes must be
 verified before claiming a feature works while the Mac is unavailable.
+
+## 237. Show board freshness and give cloud crawls time to publish (2026-12-02)
+
+Show the last published crawl for the selected lane on Jobs and flag delays
+after six hours. Load the existing run ledger after the board to keep it out
+of initial Jobs loading. The December 2 new-grad run spent about 32 minutes
+crawling before publication, while the internship job repeatedly expired
+after 18 minutes. Budget 60 minutes for each job and stream the logs to show
+the last stage reached on cancelled runs.
+
+The Mac's publisher guards check the common ancestor to distinguish local
+changes from state published upstream during collection. Keep public post
+collection on the Mac and cloud state on GitHub. The daily Stories report
+can supply a verified official link for the existing owner manual-add flow
+without publishing ephemeral Story content.

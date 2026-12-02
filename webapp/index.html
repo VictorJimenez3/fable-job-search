@@ -1005,6 +1005,7 @@ function scheduleBackgroundRefresh() {
   const refresh = () => {
     backgroundRenderQueued = false;
     if (S.tab === "jobs" && laneState().ready) {
+      renderJobsCrawlStatus();
       syncFilterUI();
       renderJobsList();
     } else render();
@@ -1135,7 +1136,7 @@ async function boot() {
     ["internship", "applied", "state/intern_applied.json", [], ownerView],
     ["internship", "feedback", "state/intern_feedback.json", {}, ownerView],
     ["internship", "companies", "state/intern_companies.json", {}, ownerView],
-    ["internship", "runs", "state/intern_runs.json", [], ownerView],
+    ["internship", "runs", "state/intern_runs.json", [], true],
     ["internship", "web", "state/intern_web_state.json", null, ownerView],
     ["shared", "notifications", "state/notification_preferences.json", {new_grad_email:true, internship_email:true}, true],
   ].filter(([, , , , enabled]) => enabled);
@@ -3164,6 +3165,24 @@ function organizeJobsFilters() {
     if (location && !button.hasAttribute("data-location")) button.dataset.location = location[1];
   });
 }
+function renderJobsCrawlStatus() {
+  const status = $("#jobsCrawlStatus");
+  if (!status) return;
+  const runs = laneState().runs;
+  const lastRun = Array.isArray(runs) ? runs.at(-1) : null;
+  const startedAt = Number(lastRun?.ts);
+  const duration = Number(lastRun?.took_s) || 0;
+  const completedAt = new Date((startedAt + duration) * 1000);
+  if (!(startedAt > 0) || !Number.isFinite(completedAt.getTime())) {
+    status.textContent = "";
+    status.hidden = true;
+    return;
+  }
+  const delayed = Date.now() - completedAt.getTime() > 6 * 60 * 60 * 1000;
+  const localTime = completedAt.toLocaleString(undefined, {dateStyle:"medium", timeStyle:"short"});
+  status.innerHTML = `<b>Last published crawl</b> <time datetime="${completedAt.toISOString()}">${esc(localTime)}</time>${delayed ? " · Refresh delayed" : ""}`;
+  status.hidden = false;
+}
 function rJobs() {
   if (!laneState().ready) {
     if (S.lane === "internship" && laneState().loadError) {
@@ -3188,6 +3207,7 @@ function rJobs() {
   const excludedCount = Object.values(S.jobs).filter(j=>isExcluded(j.id)).length;
   // toolbar renders once; typing re-renders only #jobsList so the input keeps focus
   $("#main").innerHTML = `${laneSettingsHTML()}${trackerPanelHTML()}
+   <div class="note" id="jobsCrawlStatus" hidden></div>
    <div class="filters">
     <div class="bar">
       <input type="search" placeholder="search roles…" value="${esc(S.filter.q)}"
@@ -3308,6 +3328,7 @@ function rJobs() {
       Notes &amp; links stay private in this browser.</div>`:""}
     <div id="jobsList"></div>`;
   organizeJobsFilters();
+  renderJobsCrawlStatus();
   syncFilterUI();
   renderJobsList();
 }
