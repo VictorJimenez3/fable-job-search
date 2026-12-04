@@ -1,5 +1,29 @@
 # CLI handoff notes
 
+## Board freshness and Zero2Sudo recovery (2026-12-02)
+
+- GitHub Actions owns the New-grad and Internships crawls. Vercel serves Jobs
+  from their published snapshots. In classic Jobs, **Last published crawl**
+  follows the lane switch and flags a delay at six hours. Both workflows now
+  give the crawl and publication job 60 minutes and stream Python logs.
+- The Mac's `com.jobradar.social` agent collects public Instagram posts
+  hourly and publishes `state/social.json` for the next crawl. The daily
+  Codex Stories check is a separate chat report. Verified employer links
+  from Stories can be saved through Pipeline's manual-add form. The anonymous
+  Zero2Sudo Notion feed is polled by the cloud crawler.
+- The November 21 Mac enrichment and later Instagram commits diverged from
+  production. The December 2 recovery saved the complete local history as
+  `backup/companion-divergence-20261202` in the dedicated Mac clone, moved
+  that clone to the live branch, and republished the collected public posts
+  in `f5ab933696b779ba34e911829e62198ae013a882`. The sync guards now check
+  changes from the common ancestor, so an upstream-only change does not
+  block the Mac or get mistaken for a local non-social commit.
+- To check these paths, inspect the lane's latest `radar.yml` or
+  `internship-radar.yml` run, the classic Jobs timestamp, and
+  `~/.jobradar/logs/social.log`. A collection can succeed with zero usable
+  employer links. The hourly public collector and daily Stories check still
+  require their existing local browser access.
+
 ## Dot integration (2026-11-04; activation pending)
 
 Victor clarified that **Dot means Dot inside ChatGPT**, and authorized building

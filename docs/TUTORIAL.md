@@ -44,9 +44,10 @@ deterministic gates allow it), and **priority** (Victor-specific
 goal/recommended ordering). The classic `score` remains available during
 migration for compatibility.
 
-- **Jobs**: every role the radar has ever seen, with persistent dropdowns for
-  role family—including **Hardware / computer engineering** and the low-priority **Product / project management**
-  lane—posting sponsorship, official DOL sponsor history, experience,
+- **Jobs**: **Last published crawl** follows the New-grad / Internships switch
+  and flags a delay when the data is over six hours old. Persistent filters
+  include role family (including **Hardware / computer engineering** and the low-priority **Product / project management**
+  lane), posting sponsorship, official DOL sponsor history, experience,
   sector, and pipeline status. Each row shows visa/years badges—including the
   important difference between "not stated" and "not analyzed"—plus historical
   sponsor context, score, salary, culture, and age. DOL history is company-level

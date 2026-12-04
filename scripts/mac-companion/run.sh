@@ -96,7 +96,9 @@ sync_repo() {
     log "local worktree changes present — preserving them for the next cycle"
     return 1
   fi
-  if ! ahead_paths="$(git diff --name-only "origin/$BRANCH..HEAD" 2>/dev/null)"; then
+  # Compare our tree to the common ancestor. Upstream-only changes are
+  # expected between runs and do not require manual recovery.
+  if ! ahead_paths="$(git diff --name-only "origin/$BRANCH...HEAD" 2>/dev/null)"; then
     log "could not inspect local commits — preserving the checkout"
     return 1
   fi

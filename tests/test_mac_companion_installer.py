@@ -29,5 +29,5 @@ def test_social_launchd_environment_preserves_opencli_and_optional_profile():
 
 
 def test_enrichment_sync_fails_closed_on_local_commit_inspection_error():
-    assert 'if ! ahead_paths="$(git diff --name-only "origin/$BRANCH..HEAD"' in RUN
+    assert 'if ! ahead_paths="$(git diff --name-only "origin/$BRANCH...HEAD"' in RUN
     assert "could not inspect local commits" in RUN

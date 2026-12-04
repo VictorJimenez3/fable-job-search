@@ -22,7 +22,11 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    # The source pass was repeatedly cancelled before it could publish. Leave
+    # room for ATS polling and state reconciliation within the two-hour schedule.
+    timeout-minutes: 60
+    env:
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
