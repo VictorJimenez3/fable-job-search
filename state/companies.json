@@ -12533,7 +12533,7 @@
   "last_ok": 0,
   "name": "Analysis Group",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "careers-datasciencecareers-analysisgroup"
@@ -12575,7 +12575,7 @@
   "last_ok": 0,
   "name": "Dewberry",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "careers-dewberry"
@@ -20311,12 +20311,12 @@
   "failures": 0,
   "first_seen": 1796372577,
   "invalidated_at": 1796372579,
-  "last_ok": 0,
+  "last_ok": 1796405143,
   "name": "The Andersons",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
-  "status": "invalid",
+  "status": "active",
   "token": "andersonsinc"
  },
  "workday:ankura:ankura": {
@@ -21391,12 +21391,12 @@
   "failures": 0,
   "first_seen": 1796372577,
   "invalidated_at": 1796372578,
-  "last_ok": 0,
+  "last_ok": 1796405144,
   "name": "Blue Cross Blue Shield of Massachusetts",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
-  "status": "invalid",
+  "status": "active",
   "token": "bcbsma"
  },
  "workday:bci:BCI_Careers": {
@@ -23396,6 +23396,22 @@
   "status": "active",
   "token": "costar"
  },
+ "workday:costar:confidential": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "confidential"
+  },
+  "failures": 0,
+  "first_seen": 1796405141,
+  "last_ok": 1796405142,
+  "name": "CoStar Group",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "costar"
+ },
  "workday:countryfinancial:COUNTRYCorporateInternships": {
   "ats": "workday",
   "extra": {
@@ -24261,6 +24277,23 @@
   "sector": "",
   "status": "active",
   "token": "elementfleet"
+ },
+ "workday:elevancehealth:ANT": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "ANT"
+  },
+  "failures": 0,
+  "first_seen": 1796405141,
+  "invalidated_at": 1796405141,
+  "last_ok": 0,
+  "name": "CareBridge",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "elevancehealth"
  },
  "workday:elevancehealth:ELV-ET": {
   "ats": "workday",
@@ -27524,12 +27557,12 @@
   "failures": 0,
   "first_seen": 1796372577,
   "invalidated_at": 1796372578,
-  "last_ok": 0,
+  "last_ok": 1796405145,
   "name": "Life Time",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
-  "status": "invalid",
+  "status": "active",
   "token": "lifetime"
  },
  "workday:lighting:jobs-and-careers": {
