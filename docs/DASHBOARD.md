@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-04 08:00 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-04 08:06 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -106,7 +106,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 71  | 23d | SambaNova | [New Grad: Cloud Platform Engineer](https://go.vansh.nyc/1qj) | Austin, TX | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 24d | Domino | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1q7) | New York, NY | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 24d | Self Financial | [Data Scientist](https://job-boards.greenhouse.io/selffinancial/jobs/6252143004) | Austin, TX | other | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/selffinancial) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 71  | 24d | National Grid | [New Grad 2027: Associate Data Analyst, Electric Projects Estimating](https://go.vansh.nyc/1rO) | Waltham, MA | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 71  | 25d | National Grid | [New Grad 2027: Associate Data Analyst, Electric Projects Estimating](https://go.vansh.nyc/1rO) | Waltham, MA | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 27d | CGI Technologies and Solutions, Inc. | [Software Developer – Entry Level](https://cgi-veterans.jobs/lafayette-la/software-developer-entry-level/9F545F1BFEFA45CA809EDE2C021C92C4/job/) | Lafayette, LA | other | unavailable | likely | [Headcount Labs engineering jobs](https://raw.githubusercontent.com/HeadcountLabs/entry-level-jobs/main/README.md) |
 | 71  | 27d | ASM International | [Software Engineer – Early Career](https://www.asm.com/open-vacancies/?gh_jid=5019821101) | Phoenix, AZ | other | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 71  | 28d | StubHub | [New Grad: Software Engineer I, Consumer Experience](https://go.vansh.nyc/1iQ) | New York, NY | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
