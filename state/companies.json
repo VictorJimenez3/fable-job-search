@@ -3921,6 +3921,19 @@
   "status": "active",
   "token": "pluralis-research"
  },
+ "ashby:podium-automation": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796372577,
+  "last_ok": 1796372578,
+  "name": "Podium Automation",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "podium-automation"
+ },
  "ashby:polymarket": {
   "ats": "ashby",
   "extra": {},
@@ -4698,6 +4711,19 @@
   "sector": "",
   "status": "active",
   "token": "standinsurance"
+ },
+ "ashby:starfish-space-inc": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796372577,
+  "last_ok": 1796372578,
+  "name": "Starfish Space",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "starfish-space-inc"
  },
  "ashby:steel": {
   "ats": "ashby",
@@ -6570,6 +6596,19 @@
   "sector": "healthtech",
   "status": "invalid",
   "token": "cedar"
+ },
+ "greenhouse:cellsignalingtechnology79": {
+  "ats": "greenhouse",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796372577,
+  "last_ok": 1796372578,
+  "name": "Cell Signaling Technology",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "cellsignalingtechnology79"
  },
  "greenhouse:celonis": {
   "ats": "greenhouse",
@@ -12494,7 +12533,7 @@
   "last_ok": 0,
   "name": "Analysis Group",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "careers-datasciencecareers-analysisgroup"
@@ -12526,6 +12565,20 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-decisionpointcorp"
+ },
+ "icims:careers-dewberry": {
+  "ats": "icims",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796372577,
+  "invalidated_at": 1796372578,
+  "last_ok": 0,
+  "name": "Dewberry",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "careers-dewberry"
  },
  "icims:careers-e2": {
   "ats": "icims",
@@ -12830,7 +12883,7 @@
   "last_ok": 0,
   "name": "Lettuce Entertain You",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "careers-leye"
@@ -13614,7 +13667,7 @@
   "last_ok": 0,
   "name": "By Light Professional IT Services",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "jobs-vincir"
@@ -14083,6 +14136,19 @@
   "sector": "",
   "status": "active",
   "token": "cfsenergy"
+ },
+ "lever:chirprobotics": {
+  "ats": "lever",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796372577,
+  "last_ok": 1796372579,
+  "name": "CHIRP Robotics",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "chirprobotics"
  },
  "lever:cimgroup": {
   "ats": "lever",
@@ -15386,6 +15452,19 @@
   "sector": "",
   "status": "active",
   "token": "solopulseco"
+ },
+ "lever:sonatype": {
+  "ats": "lever",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796372577,
+  "last_ok": 1796372579,
+  "name": "Sonatype",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "sonatype"
  },
  "lever:spawglass": {
   "ats": "lever",
@@ -19435,7 +19514,7 @@
   "last_ok": 0,
   "name": "Avanade",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "accenture"
@@ -20222,6 +20301,23 @@
   "sector": "",
   "status": "active",
   "token": "andersen"
+ },
+ "workday:andersonsinc:TheAndersonsCareers": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "TheAndersonsCareers"
+  },
+  "failures": 0,
+  "first_seen": 1796372577,
+  "invalidated_at": 1796372579,
+  "last_ok": 0,
+  "name": "The Andersons",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "andersonsinc"
  },
  "workday:ankura:ankura": {
   "ats": "workday",
@@ -21286,6 +21382,23 @@
   "status": "active",
   "token": "bcbsla"
  },
+ "workday:bcbsma:bcbsma": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd5",
+   "site": "bcbsma"
+  },
+  "failures": 0,
+  "first_seen": 1796372577,
+  "invalidated_at": 1796372578,
+  "last_ok": 0,
+  "name": "Blue Cross Blue Shield of Massachusetts",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "bcbsma"
+ },
  "workday:bci:BCI_Careers": {
   "ats": "workday",
   "extra": {
@@ -21818,7 +21931,7 @@
   "last_ok": 0,
   "name": "Bruce Power",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "brucepower"
@@ -23467,7 +23580,7 @@
   "last_ok": 0,
   "name": "Curtiss-Wright",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "curtisswright"
@@ -25162,7 +25275,7 @@
   "last_ok": 0,
   "name": "Grand Canyon Education",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "gcu"
@@ -27401,6 +27514,23 @@
   "sector": "",
   "status": "active",
   "token": "lifefitness"
+ },
+ "workday:lifetime:lifetime": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "lifetime"
+  },
+  "failures": 0,
+  "first_seen": 1796372577,
+  "invalidated_at": 1796372578,
+  "last_ok": 0,
+  "name": "Life Time",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "lifetime"
  },
  "workday:lighting:jobs-and-careers": {
   "ats": "workday",
@@ -30185,7 +30315,7 @@
   "last_ok": 0,
   "name": "Proofpoint",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "proofpoint"
@@ -30734,7 +30864,7 @@
   "last_ok": 0,
   "name": "Renishaw",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "renishaw"
@@ -31649,7 +31779,7 @@
   "last_ok": 0,
   "name": "Simons Foundation",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "simonsfoundation"
@@ -32452,12 +32582,12 @@
   "failures": 0,
   "first_seen": 1796208531,
   "invalidated_at": 1796208532,
-  "last_ok": 0,
+  "last_ok": 1796372582,
   "name": "Somnigroup",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
-  "status": "invalid",
+  "status": "active",
   "token": "tempurpedic"
  },
  "workday:tencent:OA_Huoshui_Platform": {
@@ -32728,7 +32858,7 @@
   "last_ok": 0,
   "name": "Tokio Marine North America Services",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "tmnas"
@@ -33626,12 +33756,12 @@
   "failures": 0,
   "first_seen": 1796208531,
   "invalidated_at": 1796208532,
-  "last_ok": 0,
+  "last_ok": 1796372582,
   "name": "Veradigm",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
-  "status": "invalid",
+  "status": "active",
   "token": "veradigm"
  },
  "workday:veralto:hachjobs": {
