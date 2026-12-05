@@ -11507,6 +11507,19 @@
   "status": "active",
   "token": "tenstorrentuniversity"
  },
+ "greenhouse:terrapowerllc": {
+  "ats": "greenhouse",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796456519,
+  "last_ok": 1796456520,
+  "name": "TerraPower",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "terrapowerllc"
+ },
  "greenhouse:testnisc": {
   "ats": "greenhouse",
   "extra": {},
@@ -12233,6 +12246,19 @@
   "sector": "",
   "status": "active",
   "token": "xantium"
+ },
+ "greenhouse:xometry": {
+  "ats": "greenhouse",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796456519,
+  "last_ok": 1796456520,
+  "name": "Xometry",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "xometry"
  },
  "greenhouse:xpengmotors": {
   "ats": "greenhouse",
@@ -13218,6 +13244,20 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-sig"
+ },
+ "icims:careers-skanska": {
+  "ats": "icims",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796456519,
+  "invalidated_at": 1796456519,
+  "last_ok": 0,
+  "name": "Skanska",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "careers-skanska"
  },
  "icims:careers-springswindowfashions": {
   "ats": "icims",
@@ -24355,7 +24395,7 @@
   "last_ok": 0,
   "name": "CareBridge",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "elevancehealth"
@@ -29540,12 +29580,12 @@
   "failures": 0,
   "first_seen": 1796429465,
   "invalidated_at": 1796429465,
-  "last_ok": 0,
+  "last_ok": 1796456520,
   "name": "Bloom Nutrition",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
-  "status": "invalid",
+  "status": "active",
   "token": "nutrabolt"
  },
  "workday:nvent:nVent": {
@@ -29683,7 +29723,7 @@
   "last_ok": 0,
   "name": "OCLC",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "oclc"
