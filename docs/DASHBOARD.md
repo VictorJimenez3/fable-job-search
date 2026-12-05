@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-05 13:24 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-05 13:58 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -18,8 +18,8 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 81 ⭐ | 4d | ByteDance | [New Grad 2027: Software Engineer, CIS](https://go.vansh.nyc/1Nq) | San Jose, CA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 80 ⭐ | 22d | SpaceX | [New Graduate Engineer, Aerospace Software (Starfall)](https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002) | Hawthorne, CA | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) · [Headcount Labs engineering jobs](https://github.com/HeadcountLabs/entry-level-jobs) · [raw.githubusercontent.com](https://raw.githubusercontent.com/HeadcountLabs/entry-level-jobs/main/README.md)<br>[Greenhouse fallback](https://boards.greenhouse.io/spacex/jobs/8939697002) |
 | 80 ⭐ | 22d | SpaceX | [New Grad 2027: Engineer, Aerospace Software (Starfall)](https://go.vansh.nyc/1wR) | Hawthorne, CA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 80 ⭐ | 22d | Johns Hopkins Applied Physics Laborato | [New Grad: Mission Modeling, Simulation & Software Engineer](https://go.vansh.nyc/1wC) | Laurel, MD | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 80 ⭐ | 22d | Johns Hopkins Applied Physics Laborato | [Mission Modeling, Simulation & Software Engineer New Grad](https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us) | Laurel, MD | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 80 ⭐ | 23d | Johns Hopkins Applied Physics Laborato | [New Grad: Mission Modeling, Simulation & Software Engineer](https://go.vansh.nyc/1wC) | Laurel, MD | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 80 ⭐ | 23d | Johns Hopkins Applied Physics Laborato | [Mission Modeling, Simulation & Software Engineer New Grad](https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us) | Laurel, MD | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 80 ⭐ | 27d | D3 | [New Grad: Frontend Engineer](https://go.vansh.nyc/1mS) | Los Angeles, CA | other | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 78 ⭐ | 10d | PayPal | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Io) | San Jose, CA | fintech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 77 ⭐ | 14d | Further | [Graduate Program: Entry Level Analytics Developer 2027](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002) | Cleveland, Ohio | other | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/furtherearlycareer) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
