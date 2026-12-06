@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-06 20:04 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-06 20:35 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -47,14 +47,14 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 73  | 16d | Bitdeer | [New Grad 2027: AI Engineering](https://go.vansh.nyc/1D9) | San Jose, CA | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 18d | Kira Learning | [Software Engineer Entry Level](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7/application?embed=true) | SF | edtech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 73  | 18d | Mirantis | [New Grad: Software Engineer - Backend - Go](https://go.vansh.nyc/1BV) | Raleigh, NC | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 73  | 18d | Atoms | [New Grad: AI Researcher](https://go.vansh.nyc/1BW) | San Francisco, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 73  | 18d | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/cssmerge/jobs/8948844002) | SF | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 73  | 18d | Atoms | [New Grad: AI Researcher](https://go.vansh.nyc/1BU) | San Francisco, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 73  | 18d | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8948841002) | SF | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 73  | 19d | Atoms | [New Grad: AI Researcher](https://go.vansh.nyc/1BW) | San Francisco, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 73  | 19d | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/cssmerge/jobs/8948844002) | SF | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 73  | 19d | Atoms | [New Grad: AI Researcher](https://go.vansh.nyc/1BU) | San Francisco, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 73  | 19d | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8948841002) | SF | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 73  | 19d | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8924635002) | SF | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 73  | 19d | Booz Allen Hamilton | [New Grad 2027: ML Engineer](https://go.vansh.nyc/1M6) | Washington, DC | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 24d | ZettaSquared | [New Grad 2027: Forward Engineer / AI Developer](https://go.vansh.nyc/1ya) | Houston, TX | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 73  | 26d | F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Perception](https://go.vansh.nyc/1p5) | Washington, DC | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 73  | 27d | F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Perception](https://go.vansh.nyc/1p5) | Washington, DC | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 29d | Ande | [Software Engineer – Early Career - AI](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true) | NYC | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 72  | ? | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://zapply.jobs/l/d/greenhouse-newsbreak-4700278006?s=gh-new-grad-data-science-jobs-2027) | Mountain View, California,... | other | late-stage startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 72  | 5d | Intuitive Research and Technology Corp | [Entry Level Software Engineer](https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168) | Huntsville, AL | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
@@ -145,7 +145,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 69  | 17d | Cadence Design Systems | [Software Engineer Recent Grad - Verification IP Team](https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/SAN-JOSE/Software-Engineering--Verification-IP-Team--Recent-Grad-2026-_R55884) | San Jose, CA | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 69  | 23d | Shield | [New Grad 2027: Engineer I, Software](https://go.vansh.nyc/1yA) | Washington, DC | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 69  | 25d | BAE Systems | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1uE) | Hudson, NH | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 69  | 26d | F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Autonomous Pilot Integration](https://go.vansh.nyc/1p6) | Washington, DC | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 69  | 27d | F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Autonomous Pilot Integration](https://go.vansh.nyc/1p6) | Washington, DC | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 69  | 27d | SeatGeek | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1p1) | New York, NY | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 69  | 29d | Rovisys | [New Grad 2027: Entry Level Engineer/Developer](https://go.vansh.nyc/1mI) | Holly Springs, NC | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 68  | 4d | NewsBreak | [Data Infrastructure Engineer New Grad](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) | Mountain View, CA | other | late-stage startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
