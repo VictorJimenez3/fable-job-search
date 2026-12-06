@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-06 21:56 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-06 22:40 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -49,7 +49,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 73  | 11d | LSEG | [New Grad 2027: AI Product & Business Associate](https://go.vansh.nyc/1Lo) | New York, NY | other | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 11d | XPENG | [Software Engineer - Computing Platform (New Graduate)](https://jobright.ai/jobs/info/6b073b3e20135524ca72b1a7?utm_campaign=Software%20Engineering&utm_source=1103) | Santa Clara, CA, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 73  | 12d | SambaNova Systems | [New Grad: AI Performance Engineer](https://go.vansh.nyc/1HY) | Austin, TX | other | late-stage startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 73  | 15d | Oracle | [Software Engineer New Grad - Oracle Cloud Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824) | Nashville, TN | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 73  | 16d | OPOWER | [New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI)](https://go.vansh.nyc/1EQ) | Nashville, TN | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 16d | Further | [New Grad 2027: AI/Data Engineer](https://go.vansh.nyc/1FN) | Cleveland, OH | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 16d | Further | [Graduate Program: Entry Level Developer 2027](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002) | Dallas, Texas | other | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/furtherearlycareer) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
@@ -117,7 +116,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 71  | 12d | Peraton | [New Grad 2027: Software Engineering, Ignite Innovator Pgm](https://go.vansh.nyc/1I8) | Blacksburg, VA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 13d | All Options | [New Grad 2027: Quantitative Trader](https://go.vansh.nyc/1GJ) | Austin, TX | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 13d | Quantiq | [New Grad: Software Developer](https://go.vansh.nyc/1GR) | Austin, TX | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 71  | 13d | Sierra | [New Grad 2027: Software Engineer, Agent](https://go.vansh.nyc/1Gs) | San Francisco, CA | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 71  | 14d | Sierra | [New Grad 2027: Software Engineer, Agent](https://go.vansh.nyc/1Gs) | San Francisco, CA | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 15d | Secureframe | [Software Engineer, New Grad](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb) | New York, NY | other | unavailable | no-history | [Headcount Labs engineering jobs](https://raw.githubusercontent.com/HeadcountLabs/entry-level-jobs/main/README.md) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions)<br>[Ashby fallback](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb/application?embed=true) |
 | 71  | 15d | Secureframe | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Gh) | New York, NY | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 16d | Further | [New Grad 2027: Analytics Developer](https://go.vansh.nyc/1FO) | Cleveland, OH | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
@@ -156,5 +155,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 81 ⭐ | 6d | SpaceX | [Software Engineer, Ads Product ](https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002) | Palo Alto, CA | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) · [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad)<br>[Jobright fallback](https://jobright.ai/jobs/info/6b0de5ff621caf01dbd9faf8?utm_campaign=Software%20Engineering&utm_source=1103) |
 | 80 ⭐ | 9d | Amazon | [Software Development Engineer (Embedded systems), Amazon Leo, Early Ca](https://jobright.ai/jobs/info/6aece2983967d67f635a091c?utm_campaign=Software%20Engineering&utm_source=1103) | Redmond, WA, United States | big_tech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 80 ⭐ | 9d | Amazon | [Software Development Engineer, Amazon Leo, Early Career - 2027 (US)](https://jobright.ai/jobs/info/6aecc6b63a3fa7f03ea89079?utm_campaign=Software%20Engineering&utm_source=1103) | Redmond, WA, United States | big_tech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
+| 80 ⭐ | 12d | Amazon | [New Grad 2027: Front-End Engineer](https://go.vansh.nyc/1Iv) | Seattle, WA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
