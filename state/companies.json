@@ -19191,6 +19191,19 @@
   "status": "active",
   "token": "TurnerTownsend"
  },
+ "smartrecruiters:UKAtomicEnergyAuthority": {
+  "ats": "smartrecruiters",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796649513,
+  "last_ok": 1796649513,
+  "name": "UK Atomic Energy Authority",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "UKAtomicEnergyAuthority"
+ },
  "smartrecruiters:Ubisoft2": {
   "ats": "smartrecruiters",
   "extra": {},
@@ -26139,6 +26152,23 @@
   "probe_attempts": 1,
   "sector": "",
   "status": "active",
+  "token": "healthcare"
+ },
+ "workday:healthcare:search": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "search"
+  },
+  "failures": 0,
+  "first_seen": 1796649513,
+  "invalidated_at": 1796649513,
+  "last_ok": 0,
+  "name": "Solventum",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
   "token": "healthcare"
  },
  "workday:heidelbergmaterials:global_hm_career_site": {
