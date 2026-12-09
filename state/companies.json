@@ -13091,7 +13091,7 @@
   "last_ok": 0,
   "name": "Kentucky Farm Bureau",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "careers-kyfb"
@@ -34286,6 +34286,23 @@
   "sector": "",
   "status": "active",
   "token": "vfc"
+ },
+ "workday:vhr-epri:epricareers": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "epricareers"
+  },
+  "failures": 0,
+  "first_seen": 1796820263,
+  "invalidated_at": 1796820264,
+  "last_ok": 0,
+  "name": "EPRI",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "vhr-epri"
  },
  "workday:vhr-genband:ribboncareers": {
   "ats": "workday",
