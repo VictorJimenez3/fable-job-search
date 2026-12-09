@@ -481,6 +481,19 @@
   "status": "active",
   "token": "abridge"
  },
+ "ashby:absci": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796777913,
+  "last_ok": 1796777919,
+  "name": "Absci",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "absci"
+ },
  "ashby:abundant": {
   "ats": "ashby",
   "extra": {},
@@ -620,6 +633,19 @@
   "sector": "",
   "status": "active",
   "token": "ambrook"
+ },
+ "ashby:american-housing": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796777913,
+  "last_ok": 1796777919,
+  "name": "The American Housing Corporation",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "american-housing"
  },
  "ashby:ami": {
   "ats": "ashby",
@@ -9226,6 +9252,19 @@
   "status": "active",
   "token": "komodohealth"
  },
+ "greenhouse:krollbondratingagency": {
+  "ats": "greenhouse",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796777913,
+  "last_ok": 1796777914,
+  "name": "Kroll Bond Rating Agency",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "krollbondratingagency"
+ },
  "greenhouse:langanengineeringandenvironmentalservicesllc": {
   "ats": "greenhouse",
   "extra": {},
@@ -13043,6 +13082,20 @@
   "status": "invalid",
   "token": "careers-kinaxis"
  },
+ "icims:careers-kyfb": {
+  "ats": "icims",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796777913,
+  "invalidated_at": 1796777914,
+  "last_ok": 0,
+  "name": "Kentucky Farm Bureau",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "careers-kyfb"
+ },
  "icims:careers-leye": {
   "ats": "icims",
   "extra": {},
@@ -14490,6 +14543,19 @@
   "status": "active",
   "token": "diversified-automation"
  },
+ "lever:dodmg": {
+  "ats": "lever",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796777913,
+  "last_ok": 1796777919,
+  "name": "HRL Laboratories",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "dodmg"
+ },
  "lever:duetti": {
   "ats": "lever",
   "extra": {},
@@ -15877,6 +15943,19 @@
   "sector": "",
   "status": "active",
   "token": "viget"
+ },
+ "lever:virginiagreen": {
+  "ats": "lever",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796777913,
+  "last_ok": 1796777919,
+  "name": "Virginia Green",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "virginiagreen"
  },
  "lever:vizai": {
   "ats": "lever",
@@ -20255,7 +20334,7 @@
   "last_ok": 0,
   "name": "Ally Financial",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "ally"
@@ -23510,7 +23589,7 @@
   "last_ok": 0,
   "name": "Cooper Standard",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "cooperstandard"
@@ -28174,7 +28253,7 @@
   "last_ok": 0,
   "name": "Maersk",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "maersk"
@@ -33661,7 +33740,7 @@
   "last_ok": 0,
   "name": "Underwriters Laboratories",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "ulse"
