@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-10 09:54 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-10 10:33 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -145,7 +145,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 77 ⭐ | 9d | SpaceX | [Facilities Maintenance Assistant](https://boards.greenhouse.io/spacex/jobs/8962599002?gh_jid=8962599002) | Memphis, TN | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 77 ⭐ | 9d | Johns Hopkins Applied Physics Laborato | [New Grad: Mission Modeling Analyst](https://go.vansh.nyc/1MO) | Laurel, MD | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 77 ⭐ | 9d | Johns Hopkins Applied Physics Laborato | [Mission Modeling Analyst New Grad](https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us) | Laurel, MD | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 77 ⭐ | 29d | Johns Hopkins Applied Physics Laborato | [Engineer/Analyst New Grad - ISRT and BMC2 Applications](https://careers.jhuapl.edu/jobs/59851?icims=1&lang=en-us) | Laurel, MD | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 76 ⭐ | 28d | Bask Health | [New Grad: Backend Engineer](https://go.vansh.nyc/1vF) | Remote | healthtech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 74  | 28d | Bask Health | [New Grad: Frontend Engineer](https://go.vansh.nyc/1wd) | Remote | healthtech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 74  | 28d | Bask | [New Grad: Backend Engineer](https://go.vansh.nyc/1vk) | Remote | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
@@ -156,5 +155,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 73  | 23d | Canonical | [New Grad 2027: Graduate Software Engineer - Open Source and Linux](https://go.vansh.nyc/1Bw) | Remote | other | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 29d | Coreintels | [New Grad: Data Analyst](https://go.vansh.nyc/1rr) | Remote | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | 8d | Coreintels | [New Grad: Software Engineer](https://go.vansh.nyc/1NP) | Remote | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 72  | 10d | Shield | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobright.ai/jobs/info/6b0d20842899ca3847386be1?utm_campaign=Software%20Engineering&utm_source=1103) | San Diego, CA, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
