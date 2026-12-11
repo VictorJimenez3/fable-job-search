@@ -906,6 +906,19 @@
   "status": "active",
   "token": "base-power"
  },
+ "ashby:basecamp-research": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796982150,
+  "last_ok": 1796982150,
+  "name": "Basecamp Research",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "basecamp-research"
+ },
  "ashby:baseten": {
   "ats": "ashby",
   "extra": {},
@@ -5422,6 +5435,19 @@
   "sector": "",
   "status": "active",
   "token": "windborne-systems"
+ },
+ "ashby:winklevosscapital": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796982150,
+  "last_ok": 1796982150,
+  "name": "Winklevoss Capital",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "winklevosscapital"
  },
  "ashby:withpace": {
   "ats": "ashby",
@@ -10383,6 +10409,19 @@
   "status": "active",
   "token": "pinterest"
  },
+ "greenhouse:planetlabs": {
+  "ats": "greenhouse",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1796982150,
+  "last_ok": 1796982150,
+  "name": "Planet Labs",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "planetlabs"
+ },
  "greenhouse:podium81": {
   "ats": "greenhouse",
   "extra": {},
@@ -13184,7 +13223,7 @@
   "last_ok": 0,
   "name": "Lowes Foods Grocery Stores",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "careers-lowesfoods"
@@ -13548,7 +13587,7 @@
   "last_ok": 0,
   "name": "Stifel",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "careers-stifel"
@@ -28306,6 +28345,23 @@
   "status": "active",
   "token": "lsu"
  },
+ "workday:lthc:CDPHPCareers": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "CDPHPCareers"
+  },
+  "failures": 0,
+  "first_seen": 1796982150,
+  "invalidated_at": 1796982150,
+  "last_ok": 0,
+  "name": "CDPHP",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "lthc"
+ },
  "workday:lthc:ExcellusBCBSCareers": {
   "ats": "workday",
   "extra": {
@@ -33078,7 +33134,7 @@
   "last_ok": 0,
   "name": "Callaway Golf",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "tcbrands"
