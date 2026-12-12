@@ -17152,6 +17152,22 @@
   "status": "active",
   "token": "elar"
  },
+ "oracle_orc:eljs:CX": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "eljs.fa.us2.oraclecloud.com",
+   "site": "CX"
+  },
+  "failures": 0,
+  "first_seen": 1797098769,
+  "last_ok": 1797098770,
+  "name": "Tiffany & Co.",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "eljs"
+ },
  "oracle_orc:elxw:CX_1001": {
   "ats": "oracle_orc",
   "extra": {
@@ -21814,7 +21830,7 @@
   "last_ok": 0,
   "name": "Barry-Wehmiller",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "barrywehmiller"
@@ -28429,7 +28445,7 @@
   "last_ok": 0,
   "name": "CDPHP",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "lthc"
