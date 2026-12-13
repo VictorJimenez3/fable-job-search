@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-13 04:32 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-13 06:28 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -154,7 +154,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 68  | 24d | Altamira Technologies | [Entry Level Intelligence Analyst](https://jobs.jobvite.com/altamiracorps/job/o0p7AfwQ?nl=1&nl=1&fr=false) | Aurora, CO | other | not classified as startup | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 68  | 26d | Global Lending Services | [Financial Analyst](https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d) | Greenville, South Carolina | other | unavailable | likely | [posting](https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d) |
 | 67  | 29d | OpenAI | [Full Stack Software Engineer, Consumer Health](https://jobs.ashbyhq.com/openai/cc1ea124-47ad-4b81-9e4e-0c69e525b62a) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/cc1ea124-47ad-4b81-9e4e-0c69e525b62a) |
-| 66  | 10d | SpaceX | [AI Tutor, Spanish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946170002?gh_jid=8946170002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
-| 66  | 10d | SpaceX | [AI Tutor, Maltese - Temporary](https://boards.greenhouse.io/spacex/jobs/8946178002?gh_jid=8946178002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
+| 66  | 11d | SpaceX | [AI Tutor, Spanish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946170002?gh_jid=8946170002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
+| 66  | 11d | SpaceX | [AI Tutor, Maltese - Temporary](https://boards.greenhouse.io/spacex/jobs/8946178002?gh_jid=8946178002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
