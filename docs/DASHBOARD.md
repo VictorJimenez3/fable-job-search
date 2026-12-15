@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-15 03:05 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-15 03:41 UTC** · companies polled directly: **2485** (registry 2944) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -146,12 +146,12 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 12d | SpaceX | [AI Tutor, Chinese - Temporary](https://boards.greenhouse.io/spacex/jobs/8946169002?gh_jid=8946169002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 66  | 12d | SpaceX | [AI Tutor, Amharic - Temporary](https://boards.greenhouse.io/spacex/jobs/8946175002?gh_jid=8946175002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 66  | 13d | SpaceX | [AI Tutor, Legal & Compliance - Temporary](https://boards.greenhouse.io/spacex/jobs/8946255002?gh_jid=8946255002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
-| 66  | 13d | SpaceX | [AI Tutor, Medicine - Temporary](https://boards.greenhouse.io/spacex/jobs/8962949002?gh_jid=8962949002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
+| 66  | 14d | SpaceX | [AI Tutor, Medicine - Temporary](https://boards.greenhouse.io/spacex/jobs/8962949002?gh_jid=8962949002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 66  | 26d | Robert Bosch Venture Capital | [Entry-level Sales and Marketing Representative - New York City - Diabl](https://jobs.smartrecruiters.com/BoschGroup/744000162385640) | Queens, NY | fintech | not classified as startup | likely | [posting](https://jobs.smartrecruiters.com/BoschGroup/744000162385640) |
 | 65  | 26d | Ramp | [Research Engineer, Agentic Systems](https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697) | Remote (US) | fintech | unavailable | no-history | [posting](https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697) |
 | 65  | 26d | Anthropic | [Applied AI Engineer, Commercial](https://job-boards.greenhouse.io/anthropic/jobs/5483945008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 65  | 28d | OpenAI | [Partner Applied AI Engineer, AWS ](https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0) |
-| 64  | 12d | Anthropic | [Lifecycle Marketing, Claude.ai Retention & Monetization](https://job-boards.greenhouse.io/anthropic/jobs/5498537008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
+| 64  | 13d | Anthropic | [Lifecycle Marketing, Claude.ai Retention & Monetization](https://job-boards.greenhouse.io/anthropic/jobs/5498537008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 64  | 20d | OpenAI | [Software Engineer, Space Foundations — Real-Time Systems](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) | Seattle | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) |
 | 64  | 20d | OpenAI | [Software Engineer, Space Foundations — Search & Databases](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) | Seattle | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
 | 64  | 21d | Amazon | [Applied Scientist, Amazon Customer Service](https://www.amazon.jobs/en/jobs/10613206/applied-scientist-amazon-customer-service) | Seattle, Washington, USA | big_tech | not classified as startup | likely | [posting](https://www.amazon.jobs/en/jobs/10613206/applied-scientist-amazon-customer-service) |
