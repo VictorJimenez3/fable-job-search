@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-16 20:08 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-16 20:45 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -111,7 +111,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 26d | Further | [Graduate Program: Entry Level Analyst 2027](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002) | Cleveland, Ohio | other | early-stage startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/furtherearlycareer) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 66  | 26d | Anthropic | [Research Engineer, Beneficial Deployments](https://job-boards.greenhouse.io/anthropic/jobs/5485188008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 66  | 27d | GlobalFoundries | [New Grad 2027: Analyst, Data Systems and Automation](https://go.vansh.nyc/1CZ) | Austin, TX | other | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 66  | 27d | Robert Bosch Venture Capital | [Entry-level Sales and Marketing Representative - New York City - Diabl](https://jobs.smartrecruiters.com/BoschGroup/744000162385640) | Queens, NY | fintech | not classified as startup | likely | [posting](https://jobs.smartrecruiters.com/BoschGroup/744000162385640) |
+| 66  | 28d | Robert Bosch Venture Capital | [Entry-level Sales and Marketing Representative - New York City - Diabl](https://jobs.smartrecruiters.com/BoschGroup/744000162385640) | Queens, NY | fintech | not classified as startup | likely | [posting](https://jobs.smartrecruiters.com/BoschGroup/744000162385640) |
 | 66  | 29d | Global Lending Services | [Financial Analyst](https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d) | Greenville, South Carolina | other | unavailable | likely | [posting](https://jobs.lever.co/glsllc/c5000462-effd-46b2-a169-14349d19719d) |
 | 64  | 14d | SpaceX | [AI Tutor, Spanish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946170002?gh_jid=8946170002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 64  | 14d | SpaceX | [AI Tutor, Maltese - Temporary](https://boards.greenhouse.io/spacex/jobs/8946178002?gh_jid=8946178002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
