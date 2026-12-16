@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-16 11:25 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-16 13:44 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -107,7 +107,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 23d | OpenAI | [Research Engineer / Research Scientist - Post Training, Memory](https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b) |
 | 66  | 23d | OpenAI | [Research Engineer/Research Scientist- Post Training, Model Experience](https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445) |
 | 66  | 23d | OpenAI | [Research Engineer/Research Scientist-Post Training, Proactivity](https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa) |
-| 66  | 24d | Anthropic | [Research Engineer, Finetuning](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) | San Francisco, CA | New York City, NY |  | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
+| 66  | 25d | Anthropic | [Research Engineer, Finetuning](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) | San Francisco, CA | New York City, NY |  | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 66  | 25d | Further | [Graduate Program: Entry Level Analyst 2027](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002) | Cleveland, Ohio | other | early-stage startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/furtherearlycareer) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 66  | 25d | Anthropic | [Research Engineer, Beneficial Deployments](https://job-boards.greenhouse.io/anthropic/jobs/5485188008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 66  | 26d | GlobalFoundries | [New Grad 2027: Analyst, Data Systems and Automation](https://go.vansh.nyc/1CZ) | Austin, TX | other | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
