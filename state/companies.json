@@ -584,6 +584,19 @@
   "status": "active",
   "token": "ai-bio"
  },
+ "ashby:airspace-intelligence.com": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797392590,
+  "last_ok": 1797392590,
+  "name": "Air Space Intelligence",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "airspace-intelligence.com"
+ },
  "ashby:algo1": {
   "ats": "ashby",
   "extra": {},
@@ -697,6 +710,19 @@
   "sector": "",
   "status": "active",
   "token": "amplify"
+ },
+ "ashby:angi": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797392590,
+  "last_ok": 1797392592,
+  "name": "Angi",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "angi"
  },
  "ashby:anthelioncap": {
   "ats": "ashby",
@@ -1392,6 +1418,19 @@
   "sector": "",
   "status": "active",
   "token": "clickhouse"
+ },
+ "ashby:cobot": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797392590,
+  "last_ok": 1797392592,
+  "name": "Collaborative Robotics",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "cobot"
  },
  "ashby:cocodelivery": {
   "ats": "ashby",
@@ -9974,6 +10013,19 @@
   "status": "active",
   "token": "ncinoearlytalent"
  },
+ "greenhouse:neptunemedical": {
+  "ats": "greenhouse",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797392590,
+  "last_ok": 1797392591,
+  "name": "Neptune Medical",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "neptunemedical"
+ },
  "greenhouse:nerostechnologies": {
   "ats": "greenhouse",
   "extra": {},
@@ -13287,7 +13339,7 @@
   "last_ok": 0,
   "name": "Kyowa Kirin",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "careers-kyowa-kirin"
@@ -13417,6 +13469,20 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-nrdc"
+ },
+ "icims:careers-oraucareers": {
+  "ats": "icims",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797392590,
+  "invalidated_at": 1797392591,
+  "last_ok": 0,
+  "name": "ORAU",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "careers-oraucareers"
  },
  "icims:careers-peraton": {
   "ats": "icims",
@@ -13721,7 +13787,7 @@
   "last_ok": 0,
   "name": "Touro University",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "careers-tcuscareers-touro"
@@ -14015,7 +14081,7 @@
   "last_ok": 0,
   "name": "SAS",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "global-sas"
@@ -14155,7 +14221,7 @@
   "last_ok": 0,
   "name": "Toll Brothers",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "jobs-tollbrothers"
@@ -14549,6 +14615,19 @@
   "sector": "",
   "status": "active",
   "token": "bosonai"
+ },
+ "lever:brightmachines": {
+  "ats": "lever",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797392590,
+  "last_ok": 1797392591,
+  "name": "Bright Machines",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "brightmachines"
  },
  "lever:brooksrunning": {
   "ats": "lever",
@@ -15000,6 +15079,19 @@
   "sector": "",
   "status": "active",
   "token": "espace"
+ },
+ "lever:esrtreit": {
+  "ats": "lever",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797392590,
+  "last_ok": 1797392592,
+  "name": "Empire State Realty Trust",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "esrtreit"
  },
  "lever:evr": {
   "ats": "lever",
@@ -17989,6 +18081,22 @@
   "sector": "",
   "status": "active",
   "token": "fa-exkk-saasfaprod1"
+ },
+ "oracle_orc:fa-extu-saasfaprod1:CX_1": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "fa-extu-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1"
+  },
+  "failures": 0,
+  "first_seen": 1797392590,
+  "last_ok": 1797392591,
+  "name": "Akamai Technologies",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "fa-extu-saasfaprod1"
  },
  "oracle_orc:fa-exty-saasfaprod1:CX_1": {
   "ats": "oracle_orc",
@@ -27606,7 +27714,7 @@
   "last_ok": 0,
   "name": "Invenergy",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "invenergyllc"
@@ -28391,12 +28499,12 @@
   "failures": 0,
   "first_seen": 1797321480,
   "invalidated_at": 1797321483,
-  "last_ok": 0,
+  "last_ok": 1797392595,
   "name": "Lilly USA",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
-  "status": "invalid",
+  "status": "active",
   "token": "lilly"
  },
  "workday:lithia:LithiaCareers": {
@@ -28874,7 +28982,7 @@
   "last_ok": 0,
   "name": "Marmon Holdings",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "marmon"
@@ -32777,7 +32885,7 @@
   "last_ok": 0,
   "name": "Snap",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "snapchat"
