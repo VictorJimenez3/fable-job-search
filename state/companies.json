@@ -6141,7 +6141,7 @@
   "name": "Artefact",
   "origin": "harvest:simplify",
   "sector": "",
-  "status": "active",
+  "status": "dup",
   "token": "artefactlinkedin"
  },
  "greenhouse:artefactnoram": {
@@ -12289,22 +12289,6 @@
   "status": "active",
   "token": "vaticlabs"
  },
- "greenhouse:veeamsoftware": {
-  "ats": "greenhouse",
-  "extra": {
-   "eu": true
-  },
-  "failures": 0,
-  "first_seen": 1789169501,
-  "invalidated_at": 1789169505,
-  "last_ok": 0,
-  "name": "Veeam Software",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "veeamsoftware"
- },
  "greenhouse:vegaamericas": {
   "ats": "greenhouse",
   "extra": {},
@@ -12739,20 +12723,6 @@
   "status": "active",
   "token": "zyngaearlycareers"
  },
- "icims:americas-cookmedical": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789517947,
-  "invalidated_at": 1789517948,
-  "last_ok": 0,
-  "name": "Cook Group",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "americas-cookmedical"
- },
  "icims:campus-americas": {
   "ats": "icims",
   "extra": {},
@@ -12808,48 +12778,6 @@
   "sector": "",
   "status": "invalid",
   "token": "career-portal-wolfandco"
- },
- "icims:career-schwab": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787973743,
-  "invalidated_at": 1787973744,
-  "last_ok": 0,
-  "name": "Charles Schwab",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "career-schwab"
- },
- "icims:careers-aluminumdynamics": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788912817,
-  "invalidated_at": 1788912823,
-  "last_ok": 0,
-  "name": "Steel Dynamics",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-aluminumdynamics"
- },
- "icims:careers-americas": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788297608,
-  "invalidated_at": 1788297610,
-  "last_ok": 0,
-  "name": "Atlassian",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-americas"
  },
  "icims:careers-barrios": {
   "ats": "icims",
@@ -12921,48 +12849,6 @@
   "status": "invalid",
   "token": "careers-brewers"
  },
- "icims:careers-campus-globalcareers-atlassian": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788426702,
-  "invalidated_at": 1788426704,
-  "last_ok": 0,
-  "name": "Atlassian",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-campus-globalcareers-atlassian"
- },
- "icims:careers-canada-secure": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788928953,
-  "invalidated_at": 1788928954,
-  "last_ok": 0,
-  "name": "SECURE",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-canada-secure"
- },
- "icims:careers-cfins": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788455671,
-  "invalidated_at": 1788455671,
-  "last_ok": 0,
-  "name": "Crum & Forster Insurance",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-cfins"
- },
  "icims:careers-citizensenergygroup": {
   "ats": "icims",
   "extra": {},
@@ -12976,20 +12862,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-citizensenergygroup"
- },
- "icims:careers-cooperhealth": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789176801,
-  "invalidated_at": 1789176802,
-  "last_ok": 0,
-  "name": "Cooper University Health Care",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-cooperhealth"
  },
  "icims:careers-cotiviti": {
   "ats": "icims",
@@ -13033,20 +12905,6 @@
   "status": "invalid",
   "token": "careers-daytonfreight"
  },
- "icims:careers-decisionpointcorp": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789605042,
-  "invalidated_at": 1789605042,
-  "last_ok": 0,
-  "name": "DecisionPoint",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-decisionpointcorp"
- },
  "icims:careers-dewberry": {
   "ats": "icims",
   "extra": {},
@@ -13089,20 +12947,6 @@
   "status": "invalid",
   "token": "careers-eastpennmanufacturing"
  },
- "icims:careers-empiricalfoods": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787694176,
-  "invalidated_at": 1787694178,
-  "last_ok": 0,
-  "name": "Empirical Foods",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-empiricalfoods"
- },
  "icims:careers-epeconsulting": {
   "ats": "icims",
   "extra": {},
@@ -13116,62 +12960,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-epeconsulting"
- },
- "icims:careers-external-careers-friedkin": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789169501,
-  "invalidated_at": 1789169501,
-  "last_ok": 0,
-  "name": "The Friedkin Group",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-external-careers-friedkin"
- },
- "icims:careers-federatedinsurance": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789000541,
-  "invalidated_at": 1789000542,
-  "last_ok": 0,
-  "name": "Federated Insurance",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-federatedinsurance"
- },
- "icims:careers-filtrationgroupcorp": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787092811,
-  "invalidated_at": 1787092813,
-  "last_ok": 0,
-  "name": "Filtration Group",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-filtrationgroupcorp"
- },
- "icims:careers-framatome": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787265867,
-  "invalidated_at": 1787265871,
-  "last_ok": 0,
-  "name": "Framatome",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-framatome"
  },
  "icims:careers-gannettfleming": {
   "ats": "icims",
@@ -13271,20 +13059,6 @@
   "status": "invalid",
   "token": "careers-here"
  },
- "icims:careers-hexagonpositioning": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788498385,
-  "invalidated_at": 1788498391,
-  "last_ok": 0,
-  "name": "Hexagon AB",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-hexagonpositioning"
- },
  "icims:careers-hrblock": {
   "ats": "icims",
   "extra": {},
@@ -13298,20 +13072,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-hrblock"
- },
- "icims:careers-humanscale": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788442475,
-  "invalidated_at": 1788442476,
-  "last_ok": 0,
-  "name": "Humanscale",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-humanscale"
  },
  "icims:careers-ice": {
   "ats": "icims",
@@ -13340,20 +13100,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-iridium"
- },
- "icims:careers-kinaxis": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788455671,
-  "invalidated_at": 1788455672,
-  "last_ok": 0,
-  "name": "Kinaxis",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-kinaxis"
  },
  "icims:careers-kyfb": {
   "ats": "icims",
@@ -13410,20 +13156,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-lowesfoods"
- },
- "icims:careers-magaero": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787586889,
-  "invalidated_at": 1787586889,
-  "last_ok": 0,
-  "name": "MAG Aerospace",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-magaero"
  },
  "icims:careers-marinerfinance": {
   "ats": "icims",
@@ -13579,34 +13311,6 @@
   "status": "invalid",
   "token": "careers-rambus"
  },
- "icims:careers-rcm": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788455671,
-  "invalidated_at": 1788455674,
-  "last_ok": 0,
-  "name": "Rockefeller Capital Management",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-rcm"
- },
- "icims:careers-resonetics": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788223023,
-  "invalidated_at": 1788223027,
-  "last_ok": 0,
-  "name": "Resonetics",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-resonetics"
- },
  "icims:careers-riversideresearch": {
   "ats": "icims",
   "extra": {},
@@ -13620,20 +13324,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-riversideresearch"
- },
- "icims:careers-rovisys": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788566660,
-  "invalidated_at": 1788566662,
-  "last_ok": 0,
-  "name": "RoviSys",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-rovisys"
  },
  "icims:careers-sas": {
   "ats": "icims",
@@ -13705,20 +13395,6 @@
   "status": "invalid",
   "token": "careers-skanska"
  },
- "icims:careers-springswindowfashions": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787409411,
-  "invalidated_at": 1787409412,
-  "last_ok": 0,
-  "name": "Springs Window Fashions",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-springswindowfashions"
- },
  "icims:careers-sri": {
   "ats": "icims",
   "extra": {},
@@ -13732,34 +13408,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-sri"
- },
- "icims:careers-sscgp": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788305629,
-  "invalidated_at": 1788305630,
-  "last_ok": 0,
-  "name": "Southern Star Central Gas Pipeline",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-sscgp"
- },
- "icims:careers-ssoe": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789517947,
-  "invalidated_at": 1789517952,
-  "last_ok": 0,
-  "name": "SSOE Group",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-ssoe"
  },
  "icims:careers-steeldynamics": {
   "ats": "icims",
@@ -13789,34 +13437,6 @@
   "status": "invalid",
   "token": "careers-stifel"
  },
- "icims:careers-strattec": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788442475,
-  "invalidated_at": 1788442476,
-  "last_ok": 0,
-  "name": "Strattec",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-strattec"
- },
- "icims:careers-taicareers-sbec": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787607777,
-  "invalidated_at": 1787607777,
-  "last_ok": 0,
-  "name": "S&B Engineers and Constructors",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-taicareers-sbec"
- },
  "icims:careers-tcuscareers-touro": {
   "ats": "icims",
   "extra": {},
@@ -13844,48 +13464,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-thesilverlining"
- },
- "icims:careers-tighebond": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789472548,
-  "invalidated_at": 1789472549,
-  "last_ok": 0,
-  "name": "Tighe & Bond",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-tighebond"
- },
- "icims:careers-upbring": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788223023,
-  "invalidated_at": 1788223024,
-  "last_ok": 0,
-  "name": "Upbring",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-upbring"
- },
- "icims:careers-usa-titanmaterials": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789517947,
-  "invalidated_at": 1789517953,
-  "last_ok": 0,
-  "name": "Titan Materials Group",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-usa-titanmaterials"
  },
  "icims:careers-uscareers-idemia": {
   "ats": "icims",
@@ -13929,34 +13507,6 @@
   "status": "invalid",
   "token": "careers-uscareers-waters"
  },
- "icims:careers-uscareers-willkie": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787175567,
-  "invalidated_at": 1787175568,
-  "last_ok": 0,
-  "name": "Willkie Farr & Gallagher",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-uscareers-willkie"
- },
- "icims:careers-usu": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788912817,
-  "invalidated_at": 1788912826,
-  "last_ok": 0,
-  "name": "Utah State University",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-usu"
- },
  "icims:careers-werfen": {
   "ats": "icims",
   "extra": {},
@@ -13971,20 +13521,6 @@
   "status": "invalid",
   "token": "careers-werfen"
  },
- "icims:careers-westernsouthern": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788287361,
-  "invalidated_at": 1788287361,
-  "last_ok": 0,
-  "name": "Western & Southern Financial Group",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-westernsouthern"
- },
  "icims:careers-wilson": {
   "ats": "icims",
   "extra": {},
@@ -13998,20 +13534,6 @@
   "sector": "",
   "status": "invalid",
   "token": "careers-wilson"
- },
- "icims:careers-wipfli": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788498385,
-  "invalidated_at": 1788498392,
-  "last_ok": 0,
-  "name": "Wipfli",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careers-wipfli"
  },
  "icims:careerseast-eastpennmanufacturing": {
   "ats": "icims",
@@ -14055,20 +13577,6 @@
   "status": "invalid",
   "token": "careersenus-itt-inc"
  },
- "icims:careersus-shure": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788426702,
-  "invalidated_at": 1788426703,
-  "last_ok": 0,
-  "name": "Shure",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "careersus-shure"
- },
  "icims:corporate-harvard": {
   "ats": "icims",
   "extra": {},
@@ -14097,20 +13605,6 @@
   "status": "invalid",
   "token": "corporatejobs-alaskaair"
  },
- "icims:externalhourly-highgate": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789413645,
-  "invalidated_at": 1789413657,
-  "last_ok": 0,
-  "name": "Highgate",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "externalhourly-highgate"
- },
  "icims:global-sas": {
   "ats": "icims",
   "extra": {},
@@ -14138,20 +13632,6 @@
   "sector": "",
   "status": "invalid",
   "token": "hmi-harvard"
- },
- "icims:homeoffice-na-urbn": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789413645,
-  "invalidated_at": 1789413647,
-  "last_ok": 0,
-  "name": "URBN",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "homeoffice-na-urbn"
  },
  "icims:hq-lifeway": {
   "ats": "icims",
@@ -14209,34 +13689,6 @@
   "status": "invalid",
   "token": "jmp-sas"
  },
- "icims:jobs-bylight": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787092811,
-  "invalidated_at": 1787092813,
-  "last_ok": 0,
-  "name": "By Light Professional IT Services",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "jobs-bylight"
- },
- "icims:jobs-cesi": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787092811,
-  "invalidated_at": 1787092813,
-  "last_ok": 0,
-  "name": "Cole Engineering Services",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "jobs-cesi"
- },
  "icims:jobs-kinaxis": {
   "ats": "icims",
   "extra": {},
@@ -14279,20 +13731,6 @@
   "status": "invalid",
   "token": "jobs-vincir"
  },
- "icims:staff-emory": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787952673,
-  "invalidated_at": 1787952675,
-  "last_ok": 0,
-  "name": "Emory University",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "staff-emory"
- },
  "icims:studentemployment-stthomas": {
   "ats": "icims",
   "extra": {},
@@ -14320,34 +13758,6 @@
   "sector": "",
   "status": "invalid",
   "token": "us-envoyair"
- },
- "icims:us-erac": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789570677,
-  "invalidated_at": 1789570678,
-  "last_ok": 0,
-  "name": "Enterprise Holdings",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "us-erac"
- },
- "icims:uscareeropenings-alliancelaundry": {
-  "ats": "icims",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1789517947,
-  "invalidated_at": 1789517954,
-  "last_ok": 0,
-  "name": "Alliance Laundry Systems",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "uscareeropenings-alliancelaundry"
  },
  "lever:AIFund": {
   "ats": "lever",
@@ -14449,20 +13859,6 @@
   "sector": "",
   "status": "active",
   "token": "Trend-Health-Partners"
- },
- "lever:Xpansiv": {
-  "ats": "lever",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1787694176,
-  "invalidated_at": 1787694179,
-  "last_ok": 0,
-  "name": "Xpansiv",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "Xpansiv"
  },
  "lever:achievers": {
   "ats": "lever",
@@ -15829,20 +15225,6 @@
   "status": "active",
   "token": "protective"
  },
- "lever:quantinuum": {
-  "ats": "lever",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788442475,
-  "invalidated_at": 1788442475,
-  "last_ok": 0,
-  "name": "Quantinuum",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "quantinuum"
- },
  "lever:questanalytics": {
   "ats": "lever",
   "extra": {},
@@ -16277,20 +15659,6 @@
   "sector": "",
   "status": "active",
   "token": "telesat"
- },
- "lever:thea": {
-  "ats": "lever",
-  "extra": {},
-  "failures": 0,
-  "first_seen": 1788029520,
-  "invalidated_at": 1788029520,
-  "last_ok": 0,
-  "name": "Thea Energy",
-  "origin": "harvest:simplify",
-  "probe_attempts": 3,
-  "sector": "",
-  "status": "invalid",
-  "token": "thea"
  },
  "lever:thetrevorproject": {
   "ats": "lever",
@@ -20165,14 +19533,15 @@
    "host": "wd1",
    "site": "Search"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792354,
   "name": "3M",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "chemicals_materials",
-  "status": "dead",
+  "status": "new",
   "token": "3m"
  },
  "workday:aaaie:CSAACareers2": {
@@ -20639,15 +20008,15 @@
    "host": "wd5",
    "site": "External"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
-  "hygiene_retry_at": 1786955147,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792343,
   "name": "Albemarle",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "chemicals_materials",
-  "status": "dead",
+  "status": "new",
   "token": "albemarle"
  },
  "workday:albemarle:ketjenexternal": {
@@ -20981,14 +20350,15 @@
    "host": "wd1",
    "site": "External"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792355,
   "name": "Applied Materials",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "semiconductors",
-  "status": "dead",
+  "status": "new",
   "token": "amat"
  },
  "workday:ambarella:ambarella": {
@@ -23564,15 +22934,15 @@
    "host": "wd5",
    "site": "jobs"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
-  "hygiene_retry_at": 1786955147,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792342,
   "name": "Chevron",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "energy",
-  "status": "dead",
+  "status": "new",
   "token": "chevron"
  },
  "workday:chrobinson:CHRobinson": {
@@ -24290,7 +23660,7 @@
   "origin": "harvest:simplify",
   "probe_attempts": 1,
   "sector": "",
-  "status": "active",
+  "status": "dup",
   "token": "costar"
  },
  "workday:costar:confidential": {
@@ -24913,14 +24283,15 @@
    "host": "wd1",
    "site": "ExternalCareers"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792353,
   "name": "Dow",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "chemicals_materials",
-  "status": "dead",
+  "status": "new",
   "token": "dow"
  },
  "workday:dowjones:Dow_Jones_Career": {
@@ -25102,14 +24473,15 @@
    "host": "wd1",
    "site": "Ecolab_External"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792345,
   "name": "Ecolab",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "chemicals_materials",
-  "status": "dead",
+  "status": "new",
   "token": "ecolab"
  },
  "workday:ecolab:ecolab_external": {
@@ -26481,14 +25853,15 @@
    "host": "wd1",
    "site": "External"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792350,
   "name": "GlobalFoundries",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "semiconductors",
-  "status": "dead",
+  "status": "new",
   "token": "globalfoundries"
  },
  "workday:globalhr:Private_Posting_No_TMP": {
@@ -26930,7 +26303,7 @@
   "origin": "harvest:simplify",
   "probe_attempts": 1,
   "sector": "",
-  "status": "active",
+  "status": "dup",
   "token": "healthcare"
  },
  "workday:healthcare:search": {
@@ -29442,14 +28815,15 @@
    "host": "wd1",
    "site": "External"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792346,
   "name": "Micron",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "semiconductors",
-  "status": "dead",
+  "status": "new",
   "token": "micron"
  },
  "workday:midlandsb:msbcareers": {
@@ -32746,14 +32120,15 @@
    "host": "wd3",
    "site": "ShellCareers"
   },
-  "failures": 5,
+  "failures": 0,
   "first_seen": 1784354642,
+  "hygiene_retry_at": 1797445546,
   "last_ok": 1794792350,
   "name": "Shell",
   "origin": "seed",
-  "probe_attempts": 1,
+  "probe_attempts": 0,
   "sector": "energy",
-  "status": "dead",
+  "status": "new",
   "token": "shell"
  },
  "workday:shi:shicareers": {
