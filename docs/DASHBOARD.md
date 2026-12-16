@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-16 20:45 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-16 21:09 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -12,7 +12,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 81 ⭐ | 21d | LSEG | [New Grad 2027: AI Product & Business Associate](https://go.vansh.nyc/1Lo) | New York, NY | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 81 ⭐ | 29d | Booz Allen Hamilton | [New Grad 2027: ML Engineer](https://go.vansh.nyc/1M6) | Washington, DC | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 80 ⭐ | 25d | Amazon | [New Grad 2027: Security Engineer](https://go.vansh.nyc/1F6) | Seattle, WA | big_tech | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 80 ⭐ | 25d | NVIDIA | [New Grad 2027: Software Engineer, DL Kernel Libraries](https://go.vansh.nyc/1F0) | Santa Clara, CA | big_tech | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 80 ⭐ | 26d | NVIDIA | [New Grad 2027: Software Engineer, DL Kernel Libraries](https://go.vansh.nyc/1F0) | Santa Clara, CA | big_tech | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 79 ⭐ | 16d | Northrop Grumman | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Ng) | Dulles, VA | other | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 79 ⭐ | 17d | Marvell Technology | [Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)](https://jobright.ai/jobs/info/6b0e41f38da39f9dd1b911e2?utm_campaign=Software%20Engineering&utm_source=1103) | Santa Clara, CA, United States | other | not classified as startup | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 79 ⭐ | 22d | SambaNova Systems | [New Grad: AI Performance Engineer](https://go.vansh.nyc/1HY) | Austin, TX | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
@@ -52,7 +52,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 73  | 29d | Atoms | [New Grad: AI Researcher](https://go.vansh.nyc/1BU) | San Francisco, CA | other | early-stage startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 29d | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8948841002) | SF | other | early-stage startup | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 73  | 29d | Atoms | [AI Researcher New Grad](https://job-boards.greenhouse.io/atoms/jobs/8924635002) | SF | other | early-stage startup | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 72  | ? | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://zapply.jobs/l/d/greenhouse-newsbreak-4700278006?s=gh-new-grad-data-science-jobs-2027) | Mountain View, California,... | other | late-stage startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
+| 72  | ? | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://zapply.jobs/l/d/greenhouse-newsbreak-4700278006?s=gh-new-grad-data-science-jobs-2027) | Mountain View, California,... | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 72  | 16d | Shield | [New Grad 2027: Engineer I, Software Test and Automation](https://go.vansh.nyc/1Me) | San Diego, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | 17d | Shield | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobright.ai/jobs/info/6b0dca944ecd54c2a7ecadc2?utm_campaign=Software%20Engineering&utm_source=1103) | San Diego, CA, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 72  | 17d | Shield | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobright.ai/jobs/info/6b0dcaa939539c788e6dc0cd?utm_campaign=Software%20Engineering&utm_source=1103) | Arlington, VA, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
