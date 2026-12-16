@@ -12779,6 +12779,34 @@
   "status": "invalid",
   "token": "career-portal-wolfandco"
  },
+ "icims:career-schwab": {
+  "ats": "icims",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797460651,
+  "invalidated_at": 1797460652,
+  "last_ok": 0,
+  "name": "Charles Schwab",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "career-schwab"
+ },
+ "icims:careers-americas": {
+  "ats": "icims",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797460651,
+  "invalidated_at": 1797460653,
+  "last_ok": 0,
+  "name": "Atlassian",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "careers-americas"
+ },
  "icims:careers-barrios": {
   "ats": "icims",
   "extra": {},
@@ -13073,6 +13101,20 @@
   "status": "invalid",
   "token": "careers-hrblock"
  },
+ "icims:careers-humanscale": {
+  "ats": "icims",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1797460651,
+  "invalidated_at": 1797460653,
+  "last_ok": 0,
+  "name": "Humanscale",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "careers-humanscale"
+ },
  "icims:careers-ice": {
   "ats": "icims",
   "extra": {},
@@ -13250,7 +13292,7 @@
   "last_ok": 0,
   "name": "ORAU",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "careers-oraucareers"
@@ -19536,12 +19578,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792354,
   "name": "3M",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "chemicals_materials",
-  "status": "new",
+  "status": "invalid",
   "token": "3m"
  },
  "workday:aaaie:CSAACareers2": {
@@ -20011,12 +20054,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792343,
   "name": "Albemarle",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "chemicals_materials",
-  "status": "new",
+  "status": "invalid",
   "token": "albemarle"
  },
  "workday:albemarle:ketjenexternal": {
@@ -20353,12 +20397,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792355,
   "name": "Applied Materials",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "semiconductors",
-  "status": "new",
+  "status": "invalid",
   "token": "amat"
  },
  "workday:ambarella:ambarella": {
@@ -22937,12 +22982,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792342,
   "name": "Chevron",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "energy",
-  "status": "new",
+  "status": "invalid",
   "token": "chevron"
  },
  "workday:chrobinson:CHRobinson": {
@@ -24286,12 +24332,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792353,
   "name": "Dow",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "chemicals_materials",
-  "status": "new",
+  "status": "invalid",
   "token": "dow"
  },
  "workday:dowjones:Dow_Jones_Career": {
@@ -24476,12 +24523,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792345,
   "name": "Ecolab",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "chemicals_materials",
-  "status": "new",
+  "status": "invalid",
   "token": "ecolab"
  },
  "workday:ecolab:ecolab_external": {
@@ -25856,12 +25904,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792350,
   "name": "GlobalFoundries",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "semiconductors",
-  "status": "new",
+  "status": "invalid",
   "token": "globalfoundries"
  },
  "workday:globalhr:Private_Posting_No_TMP": {
@@ -28818,12 +28867,13 @@
   "failures": 0,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
+  "invalidated_at": 1797460651,
   "last_ok": 1794792346,
   "name": "Micron",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "semiconductors",
-  "status": "new",
+  "status": "invalid",
   "token": "micron"
  },
  "workday:midlandsb:msbcareers": {
@@ -30520,6 +30570,22 @@
   "status": "active",
   "token": "pg"
  },
+ "workday:phigroup:phihealthcareers": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd12",
+   "site": "phihealthcareers"
+  },
+  "failures": 0,
+  "first_seen": 1797460651,
+  "last_ok": 1797460653,
+  "name": "PHI Air Medical",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "phigroup"
+ },
  "workday:philips:jobs-and-careers": {
   "ats": "workday",
   "extra": {
@@ -31436,6 +31502,22 @@
   "status": "active",
   "token": "richemont"
  },
+ "workday:rideuta:uta": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd12",
+   "site": "uta"
+  },
+  "failures": 0,
+  "first_seen": 1797460651,
+  "last_ok": 1797460654,
+  "name": "UTA",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "rideuta"
+ },
  "workday:risepoint:Risepoint": {
   "ats": "workday",
   "extra": {
@@ -32120,15 +32202,15 @@
    "host": "wd3",
    "site": "ShellCareers"
   },
-  "failures": 0,
+  "failures": 1,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
-  "last_ok": 1794792350,
+  "last_ok": 1797460652,
   "name": "Shell",
   "origin": "seed",
-  "probe_attempts": 0,
+  "probe_attempts": 1,
   "sector": "energy",
-  "status": "new",
+  "status": "active",
   "token": "shell"
  },
  "workday:shi:shicareers": {
