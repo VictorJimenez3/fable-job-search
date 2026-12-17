@@ -17611,6 +17611,22 @@
   "status": "active",
   "token": "hcal"
  },
+ "oracle_orc:hccz:CX_2": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "hccz.fa.em3.oraclecloud.com",
+   "site": "CX_2"
+  },
+  "failures": 0,
+  "first_seen": 1797539594,
+  "last_ok": 1797539595,
+  "name": "Pearson",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "hccz"
+ },
  "oracle_orc:hcgn:CX_1": {
   "ats": "oracle_orc",
   "extra": {
@@ -19575,7 +19591,7 @@
    "host": "wd1",
    "site": "Search"
   },
-  "failures": 2,
+  "failures": 3,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
@@ -24520,7 +24536,7 @@
    "host": "wd1",
    "site": "Ecolab_External"
   },
-  "failures": 2,
+  "failures": 3,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
@@ -25901,7 +25917,7 @@
    "host": "wd1",
    "site": "External"
   },
-  "failures": 2,
+  "failures": 3,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
@@ -27588,6 +27604,23 @@
   "sector": "",
   "status": "active",
   "token": "kantar"
+ },
+ "workday:kbi:Kontoor": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd5",
+   "site": "Kontoor"
+  },
+  "failures": 0,
+  "first_seen": 1797539594,
+  "invalidated_at": 1797539595,
+  "last_ok": 0,
+  "name": "Kontoor Brands",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "kbi"
  },
  "workday:kbr:KBR_Careers": {
   "ats": "workday",
@@ -32202,7 +32235,7 @@
    "host": "wd3",
    "site": "ShellCareers"
   },
-  "failures": 4,
+  "failures": 5,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "last_ok": 1797460652,
@@ -32210,7 +32243,7 @@
   "origin": "seed",
   "probe_attempts": 1,
   "sector": "energy",
-  "status": "active",
+  "status": "dead",
   "token": "shell"
  },
  "workday:shi:shicareers": {
@@ -34352,6 +34385,22 @@
   "sector": "",
   "status": "active",
   "token": "vanguard"
+ },
+ "workday:velco:VELCO": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd12",
+   "site": "VELCO"
+  },
+  "failures": 0,
+  "first_seen": 1797539594,
+  "last_ok": 1797539596,
+  "name": "VELCO",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "velco"
  },
  "workday:venerable:venerablecareers": {
   "ats": "workday",
