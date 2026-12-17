@@ -12788,7 +12788,7 @@
   "last_ok": 0,
   "name": "Charles Schwab",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "career-schwab"
@@ -12802,7 +12802,7 @@
   "last_ok": 0,
   "name": "Atlassian",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "careers-americas"
@@ -13110,7 +13110,7 @@
   "last_ok": 0,
   "name": "Humanscale",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "careers-humanscale"
@@ -19575,16 +19575,16 @@
    "host": "wd1",
    "site": "Search"
   },
-  "failures": 0,
+  "failures": 1,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
-  "last_ok": 1794792354,
+  "last_ok": 1797500705,
   "name": "3M",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "chemicals_materials",
-  "status": "invalid",
+  "status": "active",
   "token": "3m"
  },
  "workday:aaaie:CSAACareers2": {
@@ -20058,7 +20058,7 @@
   "last_ok": 1794792343,
   "name": "Albemarle",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "chemicals_materials",
   "status": "invalid",
   "token": "albemarle"
@@ -20401,7 +20401,7 @@
   "last_ok": 1794792355,
   "name": "Applied Materials",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "semiconductors",
   "status": "invalid",
   "token": "amat"
@@ -22986,7 +22986,7 @@
   "last_ok": 1794792342,
   "name": "Chevron",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "energy",
   "status": "invalid",
   "token": "chevron"
@@ -24336,7 +24336,7 @@
   "last_ok": 1794792353,
   "name": "Dow",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "chemicals_materials",
   "status": "invalid",
   "token": "dow"
@@ -24520,16 +24520,16 @@
    "host": "wd1",
    "site": "Ecolab_External"
   },
-  "failures": 0,
+  "failures": 1,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
-  "last_ok": 1794792345,
+  "last_ok": 1797500705,
   "name": "Ecolab",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "chemicals_materials",
-  "status": "invalid",
+  "status": "active",
   "token": "ecolab"
  },
  "workday:ecolab:ecolab_external": {
@@ -25901,16 +25901,16 @@
    "host": "wd1",
    "site": "External"
   },
-  "failures": 0,
+  "failures": 1,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
-  "last_ok": 1794792350,
+  "last_ok": 1797500706,
   "name": "GlobalFoundries",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "semiconductors",
-  "status": "invalid",
+  "status": "active",
   "token": "globalfoundries"
  },
  "workday:globalhr:Private_Posting_No_TMP": {
@@ -28871,7 +28871,7 @@
   "last_ok": 1794792346,
   "name": "Micron",
   "origin": "seed",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "semiconductors",
   "status": "invalid",
   "token": "micron"
@@ -32202,7 +32202,7 @@
    "host": "wd3",
    "site": "ShellCareers"
   },
-  "failures": 2,
+  "failures": 3,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "last_ok": 1797460652,
