@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-17 05:55 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-17 06:05 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -125,7 +125,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 62  | 26d | OpenAI | [Data Scientist, Integrity](https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789) |
 | 62  | 28d | OpenAI | [Software Engineer, Agent Identity](https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/a9a5a979-06a5-49af-95f3-7c537e3105c0) |
 | 62  | 29d | OpenAI | [Full Stack Software Engineer, Dots for Companies](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/7447dd43-9bf5-445f-bb8c-ba57756c8d04) |
-| 61  | 14d | SpaceX | [AI Tutor – Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002) | Remote in India | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 61  | 15d | SpaceX | [AI Tutor – Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002) | Remote in India | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 61  | 15d | SpaceX | [AI Tutor](https://job-boards.greenhouse.io/spacexglobal/jobs/8966645002) | Remote in USA | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 61  | 22d | OpenAI | [Software Engineer, Space Foundations — Search & Databases](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) | Seattle | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092) |
 | 61  | 22d | OpenAI | [Software Engineer, Backend — ChatGPT Voice](https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a) |
