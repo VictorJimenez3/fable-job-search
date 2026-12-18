@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-18 07:55 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-18 08:33 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -42,7 +42,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 73  | 22d | M&T Bank | [New Grad 2027: Technology Development Program - Software Engineering (](https://go.vansh.nyc/1Ln) | Buffalo, NY | fintech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 27d | OPOWER | [New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI)](https://go.vansh.nyc/1EQ) | Nashville, TN | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | ? | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://zapply.jobs/l/d/greenhouse-newsbreak-4700278006?s=gh-new-grad-data-science-jobs-2027) | Mountain View, California,... | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
-| 72  | 17d | Shield | [New Grad 2027: Engineer I, Software Test and Automation](https://go.vansh.nyc/1Me) | San Diego, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 72  | 18d | Shield | [New Grad 2027: Engineer I, Software Test and Automation](https://go.vansh.nyc/1Me) | San Diego, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | 19d | Shield | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobright.ai/jobs/info/6b0dca944ecd54c2a7ecadc2?utm_campaign=Software%20Engineering&utm_source=1103) | San Diego, CA, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 72  | 19d | Shield | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobright.ai/jobs/info/6b0dcaa939539c788e6dc0cd?utm_campaign=Software%20Engineering&utm_source=1103) | Arlington, VA, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 72  | 22d | Manufacturers and Traders Trust | [New Grad 2027: Technology Development Program - Software Engineering, ](https://go.vansh.nyc/1Ks) | Buffalo, NY | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
