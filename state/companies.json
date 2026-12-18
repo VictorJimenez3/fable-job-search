@@ -16229,6 +16229,22 @@
   "status": "active",
   "token": "edbz"
  },
+ "oracle_orc:edix:CX_1": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "edix.fa.us2.oraclecloud.com",
+   "site": "CX_1"
+  },
+  "failures": 0,
+  "first_seen": 1797571068,
+  "last_ok": 1797571069,
+  "name": "Corsair",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "edix"
+ },
  "oracle_orc:edmn:CX_1": {
   "ats": "oracle_orc",
   "extra": {
@@ -19591,7 +19607,7 @@
    "host": "wd1",
    "site": "Search"
   },
-  "failures": 4,
+  "failures": 5,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
@@ -19600,7 +19616,7 @@
   "origin": "seed",
   "probe_attempts": 3,
   "sector": "chemicals_materials",
-  "status": "active",
+  "status": "dead",
   "token": "3m"
  },
  "workday:aaaie:CSAACareers2": {
@@ -24536,7 +24552,7 @@
    "host": "wd1",
    "site": "Ecolab_External"
   },
-  "failures": 4,
+  "failures": 5,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
@@ -24545,7 +24561,7 @@
   "origin": "seed",
   "probe_attempts": 3,
   "sector": "chemicals_materials",
-  "status": "active",
+  "status": "dead",
   "token": "ecolab"
  },
  "workday:ecolab:ecolab_external": {
@@ -25917,7 +25933,7 @@
    "host": "wd1",
    "site": "External"
   },
-  "failures": 4,
+  "failures": 5,
   "first_seen": 1784354642,
   "hygiene_retry_at": 1797445546,
   "invalidated_at": 1797460651,
@@ -25926,7 +25942,7 @@
   "origin": "seed",
   "probe_attempts": 3,
   "sector": "semiconductors",
-  "status": "active",
+  "status": "dead",
   "token": "globalfoundries"
  },
  "workday:globalhr:Private_Posting_No_TMP": {
@@ -28158,6 +28174,23 @@
   "sector": "",
   "status": "active",
   "token": "lowes"
+ },
+ "workday:lozier:lozier_careers": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd5",
+   "site": "lozier_careers"
+  },
+  "failures": 0,
+  "first_seen": 1797571068,
+  "invalidated_at": 1797571068,
+  "last_ok": 0,
+  "name": "Lozier",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "lozier"
  },
  "workday:lplfinancial:university": {
   "ats": "workday",
