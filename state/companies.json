@@ -24768,6 +24768,23 @@
   "status": "active",
   "token": "enbridge"
  },
+ "workday:endurance:SompoInternational": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd103",
+   "site": "SompoInternational"
+  },
+  "failures": 0,
+  "first_seen": 1797612939,
+  "invalidated_at": 1797612939,
+  "last_ok": 0,
+  "name": "Sompo International Holdings",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "endurance"
+ },
  "workday:ensemblehp:ensemblehealthpartnerscareers": {
   "ats": "workday",
   "extra": {
@@ -27900,6 +27917,40 @@
   "status": "active",
   "token": "lbg"
  },
+ "workday:learfield:Learfield": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd5",
+   "site": "Learfield"
+  },
+  "failures": 0,
+  "first_seen": 1797612939,
+  "invalidated_at": 1797612939,
+  "last_ok": 0,
+  "name": "Learfield",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "learfield"
+ },
+ "workday:learfield:SIDEARM": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd5",
+   "site": "SIDEARM"
+  },
+  "failures": 0,
+  "first_seen": 1797612939,
+  "invalidated_at": 1797612939,
+  "last_ok": 0,
+  "name": "SIDEARM Sports",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "learfield"
+ },
  "workday:lego:LEGO_External": {
   "ats": "workday",
   "extra": {
@@ -28200,7 +28251,7 @@
   "last_ok": 0,
   "name": "Lozier",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "lozier"
@@ -30140,6 +30191,23 @@
   "sector": "",
   "status": "active",
   "token": "odl"
+ },
+ "workday:ohiohealth:ohiohealthjobs": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd5",
+   "site": "ohiohealthjobs"
+  },
+  "failures": 0,
+  "first_seen": 1797612939,
+  "invalidated_at": 1797612939,
+  "last_ok": 0,
+  "name": "Ohiohealth",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "ohiohealth"
  },
  "workday:okgov:okgovjobs": {
   "ats": "workday",
@@ -33432,6 +33500,22 @@
   "sector": "",
   "status": "active",
   "token": "thermofisher"
+ },
+ "workday:thgrp:envita": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd12",
+   "site": "envita"
+  },
+  "failures": 0,
+  "first_seen": 1797612939,
+  "last_ok": 1797612940,
+  "name": "Envita Solutions",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "thgrp"
  },
  "workday:thinkbrg:BRG_External_Career_Site": {
   "ats": "workday",
