@@ -1,22 +1,6 @@
 [
  {
   "aggregators": {
-   "simplify": 3319
-  },
-  "alerts": 0,
-  "ats": {
-   "companies_polled": 9,
-   "failed": 0,
-   "ok": 9
-  },
-  "dropped_by_gates": 3629,
-  "new_jobs": 2,
-  "registry_size": 1943,
-  "took_s": 24.1,
-  "ts": 1790886620
- },
- {
-  "aggregators": {
    "simplify": 3413
   },
   "alerts": 1,
@@ -4798,5 +4782,21 @@
   "registry_size": 2480,
   "took_s": 2.0,
   "ts": 1797571068
+ },
+ {
+  "aggregators": {
+   "simplify": 2305
+  },
+  "alerts": 0,
+  "ats": {
+   "companies_polled": 0,
+   "failed": 0,
+   "ok": 0
+  },
+  "dropped_by_gates": 1840,
+  "new_jobs": 0,
+  "registry_size": 2481,
+  "took_s": 2.2,
+  "ts": 1797593837
  }
 ]
