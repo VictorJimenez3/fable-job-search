@@ -1,13 +1,13 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-18 18:58 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-18 19:26 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
 | Score | Age | Company | Role | Location | Sector | Startup stage | Sponsor history | Src |
 |---|---|---|---|---|---|---|---|---|
 | 85 🔥 | 24d | Roblox | [[2027] Software Engineer, Early Career | Roblox](https://careers.roblox.com/jobs/8072244) | San Mateo, CA | big_tech | not classified as startup | likely | [Data by YubHub — graduate engineering](https://feeds.yubhub.co/facet/graduate/engineering.json) |
-| 81 ⭐ | 16d | ByteDance | [New Grad 2027: Software Engineer (Infrastructure Distributed Storage)](https://go.vansh.nyc/1NR) | San Jose, CA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 81 ⭐ | 17d | ByteDance | [New Grad 2027: Software Engineer (Infrastructure Distributed Storage)](https://go.vansh.nyc/1NR) | San Jose, CA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 81 ⭐ | 19d | Rivet Industries | [Software Engineer, XR Team (New Grads) ](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | Bellevue, WA | other | early-stage startup | likely | [posting](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) |
 | 81 ⭐ | 22d | XPENG Motors | [New Grad: Software Engineer - Computing Platform](https://go.vansh.nyc/1Jt) | Santa Clara, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 81 ⭐ | 22d | XPENG Motors | [Software Engineer New Grad - Computing Platform](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) | Santa Clara, CA | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
@@ -40,7 +40,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 74  | 28d | Anduril | [RF Integration Systems Engineer, Early Career](https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007) | Costa Mesa, California, United States | big_tech | early-stage startup | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/andurilindustries) |
 | 74  | 28d | Anduril | [Mission Systems Engineer, Early Career](https://boards.greenhouse.io/andurilindustries/jobs/5303479007?gh_jid=5303479007) | Costa Mesa, California, United States | big_tech | early-stage startup | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/andurilindustries) |
 | 73  | 22d | M&T Bank | [New Grad 2027: Technology Development Program - Software Engineering (](https://go.vansh.nyc/1Ln) | Buffalo, NY | fintech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 73  | 27d | OPOWER | [New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI)](https://go.vansh.nyc/1EQ) | Nashville, TN | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 73  | 28d | OPOWER | [New Grad 2027: Software Engineer, Oracle Cloud Infrastructure (OCI)](https://go.vansh.nyc/1EQ) | Nashville, TN | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | ? | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://zapply.jobs/l/d/greenhouse-newsbreak-4700278006?s=gh-new-grad-data-science-jobs-2027) | Mountain View, California,... | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 72  | 18d | Shield | [New Grad 2027: Engineer I, Software Test and Automation](https://go.vansh.nyc/1Me) | San Diego, CA | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | 19d | Shield | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobright.ai/jobs/info/6b0dca944ecd54c2a7ecadc2?utm_campaign=Software%20Engineering&utm_source=1103) | San Diego, CA, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
@@ -75,7 +75,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 75 ⭐ | 17d | Johns Hopkins Applied Physics Laborato | [New Grad: Mission Modeling Analyst](https://go.vansh.nyc/1MO) | Laurel, MD | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 75 ⭐ | 17d | Johns Hopkins Applied Physics Laborato | [Mission Modeling Analyst New Grad](https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us) | Laurel, MD | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 73  | 17d | Synteq | [Engineering role (HN Who is Hiring): Synteq | Junior Network Administr](https://news.ycombinator.com/item?id=50717722) |  | other | unavailable | no-history | [Hacker News Who Is Hiring](https://news.ycombinator.com/item?id=50716606) |
-| 72  | 16d | Coreintels | [New Grad: Software Engineer](https://go.vansh.nyc/1NP) | Remote | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 72  | 17d | Coreintels | [New Grad: Software Engineer](https://go.vansh.nyc/1NP) | Remote | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 24d | Datalab USA | [Production Programmer – Entry Level SQL Developer](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply) | Germantown, MD | other | early-stage startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 69  | 23d | Veeva Systems | [New Grad 2027: Associate Software Engineer](https://go.vansh.nyc/1IJ) | Raleigh, NC | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 69  | 26d | OpenAI | [Research Engineer / Research Scientist, Health](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) |
