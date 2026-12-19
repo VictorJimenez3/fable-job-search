@@ -1,6 +1,6 @@
 # 🎯 Job Radar — live dashboard
 
-_Last run: **2026-12-19 05:44 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1617 stored** · new this run: **1** · alerts this run: **0**_
+_Last run: **2026-12-19 11:00 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1613 stored** · new this run: **0** · alerts this run: **0**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -22,11 +22,11 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 77 ⭐ | 3d | Ambiq | [Validation Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | Austin, TX | other | simplify |
 | 77 ⭐ | 4d | Micron Technology | [ATE Test Engineer Intern - DRAM](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) | Boise, ID | semiconductors | simplify |
 | 77 ⭐ | 25d | United Parcel Service | [Industrial Engineering Intern](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Spring-Intern_R26043805) | United States | other | simplify |
-| 77 ⭐ | 27d | iA | [Industrial Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936412681_1) | Johnson City, NY | other | simplify |
-| 76 ⭐ | 7h | Forward Networks | [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | Santa Clara, CA | other | simplify |
-| 76 ⭐ | 8h | DensityAI | [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | other | simplify |
-| 76 ⭐ | 10h | Synopsys | [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) | Canonsburg, PA | other | simplify |
-| 76 ⭐ | 14h | Teknor Apex Company | [Analytics Engineer Co-op](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) | Pawtucket, RI | other | simplify |
+| 77 ⭐ | 28d | iA | [Industrial Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936412681_1) | Johnson City, NY | other | simplify |
+| 76 ⭐ | 12h | Forward Networks | [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | Santa Clara, CA | other | simplify |
+| 76 ⭐ | 13h | DensityAI | [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | other | simplify |
+| 76 ⭐ | 15h | Synopsys | [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) | Canonsburg, PA | other | simplify |
+| 76 ⭐ | 19h | Teknor Apex Company | [Analytics Engineer Co-op](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) | Pawtucket, RI | other | simplify |
 | 76 ⭐ | 1d | Lux Aeterna | [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Denver, CO | other | simplify |
 | 76 ⭐ | 1d | Planet Labs | [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | SF | other | simplify |
 | 76 ⭐ | 1d | Moog | [Design Engineer Intern - Embedded Systems](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA | other | simplify |
@@ -106,7 +106,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 7d | Terranova | [Embedded Systems Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) | Berkeley, CA | other | simplify |
 | 66  | 7d | Eulerity | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | NYC | other | simplify |
 | 66  | 7d | Genius Sports | [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003) | NYC | other | simplify |
-| 64  | 7d | Passive Logic | [Embedded Systems Engineer Intern - Wireless Product](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) | Holladay, UT | other | simplify |
+| 64  | 8d | Passive Logic | [Embedded Systems Engineer Intern - Wireless Product](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) | Holladay, UT | other | simplify |
 | 64  | 8d | Amazon | [ASIC Engineer Intern](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) | Austin, TX | other | simplify |
 | 64  | 8d | Ralliant | [Quantum Sensing Engineer Intern - Summer 2027](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) | Beaverton, OR | other | simplify |
 | 64  | 8d | Ralliant | [Silicon Photonics Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) | Beaverton, OR | other | simplify |
@@ -124,7 +124,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 64  | 9d | International | [Engineer Intern](https://careers.international.com/jobs/62132?icims=1&lang=en-us) | Lisle, IL | other | simplify |
 | 64  | 9d | Forward Networks | [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) | Santa Clara, CA | other | simplify |
 | 64  | 9d | Schneider Electric | [Electrical Engineer Intern](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) | Cedar Rapids, IA | other | simplify |
-| 64  | 9d | Acquired Data Solutions | [Test Integration Engineer Intern](https://acquiredata.bamboohr.com/careers/26/) | Rockville, MD | other | simplify |
+| 64  | 10d | Acquired Data Solutions | [Test Integration Engineer Intern](https://acquiredata.bamboohr.com/careers/26/) | Rockville, MD | other | simplify |
 | 64  | 10d | Persona AI | [Data Collection Engineer Intern](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true) | Houston, TX | other | simplify |
 | 64  | 10d | Cerebras | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b/application?embed=true) | Sunnyvale, CA | other | simplify |
 | 64  | 10d | Booz Allen | [Systems Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0254672) | Fort Walton Beach, FL | other | simplify |
