@@ -1,37 +1,31 @@
 # 🎯 Job Radar — live dashboard
 
-_Last run: **2026-12-19 11:00 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1613 stored** · new this run: **0** · alerts this run: **0**_
+_Last run: **2026-12-19 13:41 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1613 stored** · new this run: **0** · alerts this run: **0**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
 | Score | Age | Company | Role | Location | Sector | Src |
 |---|---|---|---|---|---|---|
-| 88 🔥 | 1d | Dominion Energy | [Data Platform Engineer Intern](https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors) | Richmond, VA | energy | simplify |
 | 88 🔥 | 11d | ASML | [Proto Operations Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449) | Wilton, CT | semiconductors | simplify |
 | 86 🔥 | 2d | 3M | [MBA Product Management Intern - Transportation & Electronics Business ](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | Maplewood, MN | chemicals_materials | simplify |
 | 86 🔥 | 14d | KLA | [Materials Science & Data Analytics R&D Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) | Milpitas, CA | semiconductors | simplify |
-| 85 🔥 | 3d | Corcept Therapeutics | [Data Science & Engineering Intern - Market Planning & Operations](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Redwood City, CA | pharma_biotech | simplify |
 | 84 ⭐ | 4d | Micron Technology | [HBM Component Validation Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814) | Boise, ID | semiconductors | simplify |
 | 84 ⭐ | 17d | Tesla | [Electrical Design Engineer Intern - Battery Electronics](https://www.tesla.com/careers/search/job/291586) | Palo Alto, CA | consumer_manufacturing | simplify |
+| 82 ⭐ | 1d | Dominion Energy | [Data Platform Engineer Intern](https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors) | Richmond, VA | energy | simplify |
 | 82 ⭐ | 2d | Monolithic Power Systems | [iOS / iPadOS Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose, CA | energy | simplify |
-| 81 ⭐ | 3d | ASML | [Optical Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--optical-engineer_J-00355461) | San Jose, CA | semiconductors | simplify |
+| 81 ⭐ | 3d | Corcept Therapeutics | [Data Science & Engineering Intern - Market Planning & Operations](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Redwood City, CA | pharma_biotech | simplify |
 | 80 ⭐ | 17d | Tesla | [Hardware Validation Engineer Intern](https://www.tesla.com/careers/search/job/291638) | Palo Alto, CA | consumer_manufacturing | simplify |
 | 79 ⭐ | 8d | Tactile Medical | [Integration Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) | Minneapolis, MN | pharma_biotech | simplify |
 | 79 ⭐ | 11d | ZOLL Medical | [Test Development Engineering Co-op](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956) | Chelmsford, MA | pharma_biotech | simplify |
 | 79 ⭐ | 25d | Blueprint AI (Mental Health) | [Product Engineering Intern](https://apply.workable.com/blueprint-health/j/6C902886A5/apply) | Remote in USA | pharma_biotech | simplify |
-| 77 ⭐ | 3d | Ambiq | [Validation Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | Austin, TX | other | simplify |
+| 77 ⭐ | 3d | ASML | [Optical Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--optical-engineer_J-00355461) | San Jose, CA | semiconductors | simplify |
 | 77 ⭐ | 4d | Micron Technology | [ATE Test Engineer Intern - DRAM](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) | Boise, ID | semiconductors | simplify |
 | 77 ⭐ | 25d | United Parcel Service | [Industrial Engineering Intern](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Spring-Intern_R26043805) | United States | other | simplify |
 | 77 ⭐ | 28d | iA | [Industrial Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936412681_1) | Johnson City, NY | other | simplify |
-| 76 ⭐ | 12h | Forward Networks | [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | Santa Clara, CA | other | simplify |
-| 76 ⭐ | 13h | DensityAI | [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | other | simplify |
-| 76 ⭐ | 15h | Synopsys | [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) | Canonsburg, PA | other | simplify |
-| 76 ⭐ | 19h | Teknor Apex Company | [Analytics Engineer Co-op](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) | Pawtucket, RI | other | simplify |
-| 76 ⭐ | 1d | Lux Aeterna | [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Denver, CO | other | simplify |
-| 76 ⭐ | 1d | Planet Labs | [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | SF | other | simplify |
-| 76 ⭐ | 1d | Moog | [Design Engineer Intern - Embedded Systems](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA | other | simplify |
-| 76 ⭐ | 1d | Northrop Grumman | [Hardware Electronics Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) | Buffalo, NY | other | simplify |
-| 76 ⭐ | 1d | Toshiba America Electronic Components | [Servo Engineer Intern](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) | San Jose, CA | other | simplify |
+| 76 ⭐ | 15h | Forward Networks | [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | Santa Clara, CA | other | simplify |
+| 76 ⭐ | 16h | DensityAI | [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | other | simplify |
+| 76 ⭐ | 18h | Synopsys | [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) | Canonsburg, PA | other | simplify |
+| 76 ⭐ | 22h | Teknor Apex Company | [Analytics Engineer Co-op](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) | Pawtucket, RI | other | simplify |
 | 75 ⭐ | 8d | UntilLabs | [Hardware Intern - Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46/apply) | California | other | simplify |
 | 75 ⭐ | 9d | Micron Technology | [DRAM Product Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794) | Boise, ID | semiconductors | simplify |
 | 75 ⭐ | 9d | Micron Technology | [Design Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379) | San Jose, CA | semiconductors | simplify |
@@ -54,6 +48,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 75 ⭐ | 26d | ASML | [Diagnostics Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---Diagnostics-Engineer_J-00358468) | Hillsboro, OR | semiconductors | simplify |
 | 75 ⭐ | 29d | Microchip Technology | [ASIC Verification Engineer Intern](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---3870-N-First-St/Intern---Engineering--ASIC-Verification-_R4973-26) | San Jose, CA | semiconductors | simplify |
 | 75 ⭐ | 29d | Intel | [Signal Integrity Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Signal-Integrity-Engineering-Intern_JR0289449) | Phoenix, AZ | semiconductors | simplify |
+| 73  | 3d | Ambiq | [Validation Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | Austin, TX | other | simplify |
 | 73  | 10d | Tesla | [Systems Architecture Engineer Intern - LV Architecture](https://www.tesla.com/careers/search/job/291573) | Palo Alto, CA | consumer_manufacturing | simplify |
 | 73  | 12d | State of North Carolina | [Groundwater Quality Data & Visualization Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) | Raleigh, NC | other | simplify |
 | 73  | 12d | State of North Carolina | [Environmental Science Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) | North Carolina | other | simplify |
@@ -70,6 +65,11 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 71  | 18d | Paccar | [Electrical Validation Engineering Intern](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors) | Mount Vernon, WA | other | simplify |
 | 71  | 19d | Rambus | [System Validation Engineering Intern](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) | San Jose, CA | other | simplify |
 | 71  | 23d | SambaNova Systems | [Post-Silicon Validation Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) | Austin, TX | other | simplify |
+| 70  | 1d | Lux Aeterna | [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Denver, CO | other | simplify |
+| 70  | 1d | Planet Labs | [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | SF | other | simplify |
+| 70  | 1d | Moog | [Design Engineer Intern - Embedded Systems](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA | other | simplify |
+| 70  | 1d | Northrop Grumman | [Hardware Electronics Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) | Buffalo, NY | other | simplify |
+| 70  | 1d | Toshiba America Electronic Components | [Servo Engineer Intern](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern) | San Jose, CA | other | simplify |
 | 70  | 2d | Amperesand | [Reliability Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) | Reno, NV | other | simplify |
 | 70  | 2d | Boston Dynamics | [Systems Test Engineer Intern](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543) | Waltham, MA | other | simplify |
 | 70  | 2d | Hitachi | [Industrial VLM & Knowledge AI Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118) | Novi, MI | other | simplify |
@@ -79,16 +79,16 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 70  | 2d | Synopsys | [R&D Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20028) | Sunnyvale, CA | other | simplify |
 | 70  | 2d | Amtrak | [System Engineer Intern](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) | Wilmington, DE | other | simplify |
 | 70  | 2d | Keysight Technologies | [Application Engineer Intern](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) | Santa Rosa, CA | other | simplify |
-| 70  | 3d | onsemi | [Semiconductor Device Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) | Scottsdale, AZ | other | simplify |
-| 70  | 3d | General Dynamics Mission Systems | [Electrical Engineer Intern](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) | Scottsdale, AZ | other | simplify |
-| 70  | 3d | Crane Co. | [Test Engineer Intern - Electrical Test](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) | Burbank, CA | other | simplify |
-| 70  | 3d | Equinix | [Forward Deployment Engineering Intern](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) | Redwood City, CA | other | simplify |
-| 70  | 3d | Bright Machines | [Robotics Engineer Intern](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) | Burlingame, CA | other | simplify |
-| 70  | 3d | Meta | [Optical Engineer Intern - Display Systems Engineering](https://www.metacareers.com/jobs/1468763265366666) | Redmond, WA | other | simplify |
-| 70  | 3d | nLIGHT | [Electrical Engineering Intern](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) | Camas, WA | other | simplify |
-| 70  | 3d | Nokia | [TRX Engineer Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) | Dallas, TX | other | simplify |
-| 70  | 3d | Vantage MedTech | [Medical Device Electrical Engineer Intern](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) | Olathe, KS | other | simplify |
-| 70  | 3d | Meta | [Optical Engineer Intern - AR Display Engines](https://www.metacareers.com/jobs/3579602805553049) | Redmond, WA | other | simplify |
+| 66  | 3d | onsemi | [Semiconductor Device Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) | Scottsdale, AZ | other | simplify |
+| 66  | 3d | General Dynamics Mission Systems | [Electrical Engineer Intern](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) | Scottsdale, AZ | other | simplify |
+| 66  | 3d | Crane Co. | [Test Engineer Intern - Electrical Test](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) | Burbank, CA | other | simplify |
+| 66  | 3d | Equinix | [Forward Deployment Engineering Intern](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) | Redwood City, CA | other | simplify |
+| 66  | 3d | Bright Machines | [Robotics Engineer Intern](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) | Burlingame, CA | other | simplify |
+| 66  | 3d | Meta | [Optical Engineer Intern - Display Systems Engineering](https://www.metacareers.com/jobs/1468763265366666) | Redmond, WA | other | simplify |
+| 66  | 3d | nLIGHT | [Electrical Engineering Intern](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) | Camas, WA | other | simplify |
+| 66  | 3d | Nokia | [TRX Engineer Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) | Dallas, TX | other | simplify |
+| 66  | 3d | Vantage MedTech | [Medical Device Electrical Engineer Intern](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS) | Olathe, KS | other | simplify |
+| 66  | 3d | Meta | [Optical Engineer Intern - AR Display Engines](https://www.metacareers.com/jobs/3579602805553049) | Redmond, WA | other | simplify |
 | 66  | 4d | Infleqtion | [Test Automation Engineer Intern](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) | Louisville, CO | other | simplify |
 | 66  | 4d | Twenty-Six Defense | [Electrical Engineer Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) | Roanoke, VA | other | simplify |
 | 66  | 4d | AMETEK | [Electrical Engineer Intern](https://jobs.ametek.com/job/Franklin-Electrical-Engineering-Intern-MA-02038/1458447100/?ats=successfactors) | Franklin, MA | other | simplify |
@@ -103,9 +103,9 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 5d | General Dynamics Mission Systems | [Digital Engineering Intern](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) | Canonsburg, PA | other | simplify |
 | 66  | 5d | Parsons | [Electrical Engineering Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) | Huntsville, AL | other | simplify |
 | 66  | 5d | Parsons | [Computer Engineer Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) | Huntsville, AL | other | simplify |
-| 66  | 7d | Terranova | [Embedded Systems Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) | Berkeley, CA | other | simplify |
-| 66  | 7d | Eulerity | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | NYC | other | simplify |
-| 66  | 7d | Genius Sports | [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003) | NYC | other | simplify |
+| 64  | 7d | Terranova | [Embedded Systems Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) | Berkeley, CA | other | simplify |
+| 64  | 7d | Eulerity | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | NYC | other | simplify |
+| 64  | 7d | Genius Sports | [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003) | NYC | other | simplify |
 | 64  | 8d | Passive Logic | [Embedded Systems Engineer Intern - Wireless Product](https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor) | Holladay, UT | other | simplify |
 | 64  | 8d | Amazon | [ASIC Engineer Intern](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) | Austin, TX | other | simplify |
 | 64  | 8d | Ralliant | [Quantum Sensing Engineer Intern - Summer 2027](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) | Beaverton, OR | other | simplify |
