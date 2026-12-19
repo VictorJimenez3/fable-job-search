@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-19 20:47 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-19 21:22 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -12,7 +12,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 81 ⭐ | 24d | XPENG Motors | [Software Engineer New Grad - Computing Platform](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) | Santa Clara, CA | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 81 ⭐ | 24d | LSEG | [New Grad 2027: AI Product & Business Associate](https://go.vansh.nyc/1Lo) | New York, NY | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 80 ⭐ | 28d | Amazon | [New Grad 2027: Security Engineer](https://go.vansh.nyc/1F6) | Seattle, WA | big_tech | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 80 ⭐ | 28d | NVIDIA | [New Grad 2027: Software Engineer, DL Kernel Libraries](https://go.vansh.nyc/1F0) | Santa Clara, CA | big_tech | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 80 ⭐ | 29d | NVIDIA | [New Grad 2027: Software Engineer, DL Kernel Libraries](https://go.vansh.nyc/1F0) | Santa Clara, CA | big_tech | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 79 ⭐ | 20d | Marvell Technology | [Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)](https://jobright.ai/jobs/info/6b0e41f38da39f9dd1b911e2?utm_campaign=Software%20Engineering&utm_source=1103) | Santa Clara, CA, United States | other | not classified as startup | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 79 ⭐ | 28d | Secureframe | [Software Engineer, New Grad](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb) | New York, NY | other | early-stage startup | no-history | [Headcount Labs engineering jobs](https://raw.githubusercontent.com/HeadcountLabs/entry-level-jobs/main/README.md) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions)<br>[Ashby fallback](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb/application?embed=true) |
 | 79 ⭐ | 28d | Secureframe | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Gh) | New York, NY | other | early-stage startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
