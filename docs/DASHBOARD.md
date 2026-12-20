@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-20 03:50 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-20 05:04 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -144,7 +144,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 52  | 29d | Honeywell Aerospace | [Software Engineer 1](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127431) | Clearwater, FL | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 52  | 29d | Honeywell Aerospace | [Embedded Software Engineer 1 - Flight Management System](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/128476) | Phoenix, AZ | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 52  | 29d | Apple | [AR/VR Software Engineer - Spatial System UI - Vision Products Software](https://jobs.apple.com/en-us/details/200696147) | Sunnyvale, CA | big_tech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 52  | 29d | HPE | [Systems / Software Engineer I](https://go.vansh.nyc/1E0) | Sunnyvale, CA | other | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 51  | 20d | Amazon | [Data Engineer, APM Video Science ](https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science) | New York, New York, USA | big_tech | not classified as startup | likely | [posting](https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science) |
 | 51  | 22d | Stripe | [Software Engineer, Full Stack Atlas](https://stripe.com/jobs/search?gh_jid=8421000) | South San Francisco, CA | fintech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/stripe) |
 | 50  | 17d | SpaceX | [AI Tutor – Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002) | Remote in India | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
@@ -156,5 +155,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 50  | 20d | Olivia Hospital & Clinic | [Application Analyst and Developer - Epic Cadence and Referrals](https://jobright.ai/jobs/info/6b0d763b2964016d6f965fd5?utm_campaign=Software%20Engineering&utm_source=1103) | Bloomington, MN, United States | healthtech | not classified as startup | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 50  | 20d | Park Nicollet Health Services | [Application Analyst and Developer - Epic Cadence and Referrals](https://jobright.ai/jobs/info/6b0d797a2964016d6f966055?utm_campaign=Software%20Engineering&utm_source=1103) | Bloomington, MN, United States | healthtech | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 50  | 20d | Hudson Hospital & Clinic | [Application Analyst and Developer - Epic Cadence and Referrals](https://jobright.ai/jobs/info/6b0d7a71621caf01dbd9be95?utm_campaign=Software%20Engineering&utm_source=1103) | Bloomington, MN, United States | healthtech | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
+| 50  | 20d | HealthPartners | [Application Analyst and Developer - Epic Cadence and Referrals](https://jobright.ai/jobs/info/6b0d7407c9045bd0de8bc187?utm_campaign=Software%20Engineering&utm_source=1103) | Bloomington, MN, United States | healthtech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
