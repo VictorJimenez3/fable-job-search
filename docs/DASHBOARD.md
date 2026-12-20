@@ -1,6 +1,6 @@
 # 🎯 Job Radar — live dashboard
 
-_Last run: **2026-12-20 13:49 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1608 stored** · new this run: **0** · alerts this run: **0**_
+_Last run: **2026-12-20 14:30 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1604 stored** · new this run: **0** · alerts this run: **0**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -22,7 +22,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 77 ⭐ | 5d | Micron Technology | [ATE Test Engineer Intern - DRAM](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) | Boise, ID | semiconductors | simplify |
 | 77 ⭐ | 26d | United Parcel Service | [Industrial Engineering Intern](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Spring-Intern_R26043805) | United States | other | simplify |
 | 77 ⭐ | 29d | iA | [Industrial Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936412681_1) | Johnson City, NY | other | simplify |
-| 76 ⭐ | 17h | Astera Labs | [Signal Integrity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA | other | simplify |
+| 76 ⭐ | 18h | Astera Labs | [Signal Integrity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA | other | simplify |
 | 75 ⭐ | 9d | UntilLabs | [Hardware Intern - Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46/apply) | California | other | simplify |
 | 75 ⭐ | 10d | Micron Technology | [DRAM Product Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794) | Boise, ID | semiconductors | simplify |
 | 75 ⭐ | 10d | Micron Technology | [Design Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379) | San Jose, CA | semiconductors | simplify |
