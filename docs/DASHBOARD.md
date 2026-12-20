@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-20 03:13 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-20 03:50 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -89,7 +89,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 28d | Anthropic | [Research Engineer, Finetuning](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) | San Francisco, CA | New York City, NY |  | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 66  | 29d | Further | [Graduate Program: Entry Level Analyst 2027](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906228002) | Cleveland, Ohio | other | early-stage startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/furtherearlycareer) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 66  | 29d | Anthropic | [Research Engineer, Beneficial Deployments](https://job-boards.greenhouse.io/anthropic/jobs/5485188008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
-| 62  | 17d | Anthropic | [Lifecycle Marketing, Claude.ai Retention & Monetization](https://job-boards.greenhouse.io/anthropic/jobs/5498537008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
+| 62  | 18d | Anthropic | [Lifecycle Marketing, Claude.ai Retention & Monetization](https://job-boards.greenhouse.io/anthropic/jobs/5498537008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 62  | 25d | OpenAI | [Software Engineer, Space Foundations — Real-Time Systems](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) | Seattle | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866) |
 | 62  | 26d | Amazon | [Applied Scientist, Amazon Customer Service](https://www.amazon.jobs/en/jobs/10613206/applied-scientist-amazon-customer-service) | Seattle, Washington, USA | big_tech | not classified as startup | likely | [posting](https://www.amazon.jobs/en/jobs/10613206/applied-scientist-amazon-customer-service) |
 | 62  | 29d | OpenAI | [Data Scientist, Integrity](https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789) |
