@@ -1,11 +1,11 @@
 {
  "events": [
   {
-   "at": "2026-12-20T13:49:39+00:00",
+   "at": "2026-12-21T17:15:39+00:00",
    "completion_tokens": 0,
    "detail": "CallFailure: HTTP 400: {'status': 400, 'title': 'Bad Request', 'detail': \"Function id '948fe171-ce7a-4332-8bc0-5e14e9025",
    "endpoint": "nvidia:nemotron",
-   "latency_ms": 76,
+   "latency_ms": 74,
    "max_tokens": 900,
    "model": "nvidia/nemotron-3-ultra-550b-a55b",
    "prompt_chars": 1973,
@@ -14,11 +14,11 @@
    "task": "company_research"
   },
   {
-   "at": "2026-12-20T13:49:39+00:00",
+   "at": "2026-12-21T17:15:39+00:00",
    "completion_tokens": 0,
    "detail": "CallFailure: HTTP 410: {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'z-ai/glm-5.2' has r",
    "endpoint": "nvidia:glm",
-   "latency_ms": 19,
+   "latency_ms": 87,
    "max_tokens": 900,
    "model": "z-ai/glm-5.2",
    "prompt_chars": 1973,
@@ -27,11 +27,11 @@
    "task": "company_research"
   },
   {
-   "at": "2026-12-20T13:49:39+00:00",
+   "at": "2026-12-21T17:15:39+00:00",
    "completion_tokens": 0,
    "detail": "CallFailure: HTTP 410: {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'deepseek-ai/deepsee",
    "endpoint": "nvidia:deepseek",
-   "latency_ms": 17,
+   "latency_ms": 25,
    "max_tokens": 900,
    "model": "deepseek-ai/deepseek-v4-pro",
    "prompt_chars": 1873,
@@ -40,11 +40,11 @@
    "task": "company_research"
   },
   {
-   "at": "2026-12-20T13:49:39+00:00",
+   "at": "2026-12-21T17:15:39+00:00",
    "completion_tokens": 0,
    "detail": "CallFailure: HTTP 410: {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'moonshotai/kimi-k2.",
    "endpoint": "nvidia:kimi",
-   "latency_ms": 18,
+   "latency_ms": 17,
    "max_tokens": 900,
    "model": "moonshotai/kimi-k2.6",
    "prompt_chars": 1873,
@@ -53,49 +53,8 @@
    "task": "company_research"
   }
  ],
- "generated_at": 1797774593,
+ "generated_at": 1797873342,
  "history": [
-  {
-   "generated_at": 1795191928,
-   "logical_calls": 6,
-   "models": {
-    "nvidia:deepseek": {
-     "errors": 1,
-     "model": "deepseek-ai/deepseek-v4-pro",
-     "ok": 0,
-     "requests": 1,
-     "tokens": 0
-    },
-    "nvidia:glm": {
-     "errors": 1,
-     "model": "z-ai/glm-5.2",
-     "ok": 0,
-     "requests": 1,
-     "tokens": 0
-    },
-    "nvidia:kimi": {
-     "errors": 1,
-     "model": "moonshotai/kimi-k2.6",
-     "ok": 0,
-     "requests": 1,
-     "tokens": 0
-    },
-    "nvidia:nemotron": {
-     "errors": 1,
-     "model": "nvidia/nemotron-3-ultra-550b-a55b",
-     "ok": 1,
-     "requests": 2,
-     "tokens": 2736
-    }
-   },
-   "provider": "nvidia-router",
-   "requests": 5,
-   "task_calls": {
-    "company_research": 3,
-    "discovery": 1,
-    "quality": 2
-   }
-  },
   {
    "generated_at": 1795275569,
    "logical_calls": 6,
@@ -1246,6 +1205,47 @@
   },
   {
    "generated_at": 1797774593,
+   "logical_calls": 6,
+   "models": {
+    "nvidia:deepseek": {
+     "errors": 1,
+     "model": "deepseek-ai/deepseek-v4-pro",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    },
+    "nvidia:glm": {
+     "errors": 1,
+     "model": "z-ai/glm-5.2",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    },
+    "nvidia:kimi": {
+     "errors": 1,
+     "model": "moonshotai/kimi-k2.6",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    },
+    "nvidia:nemotron": {
+     "errors": 1,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    }
+   },
+   "provider": "nvidia-router",
+   "requests": 4,
+   "task_calls": {
+    "company_research": 3,
+    "discovery": 1,
+    "quality": 2
+   }
+  },
+  {
+   "generated_at": 1797873342,
    "logical_calls": 6,
    "models": {
     "nvidia:deepseek": {
