@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-21 08:17 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-21 08:54 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -142,7 +142,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 49  | 19d | SpaceX | [AI Tutor, Oromo - Temporary](https://boards.greenhouse.io/spacex/jobs/8946176002?gh_jid=8946176002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) · [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions)<br>[Greenhouse fallback](https://boards.greenhouse.io/spacex/jobs/8946176002) |
 | 49  | 19d | SpaceX | [AI Tutor, Irish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946177002?gh_jid=8946177002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 49  | 19d | Intuitive | [Territory Sales Associate](https://jobs.smartrecruiters.com/Intuitive/744000164624649) | Phoenix, AZ | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000164624649) |
-| 49  | 19d | SpaceX | [AI Tutor, Humanities - Temporary](https://boards.greenhouse.io/spacex/jobs/8946343002?gh_jid=8946343002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
+| 49  | 20d | SpaceX | [AI Tutor, Humanities - Temporary](https://boards.greenhouse.io/spacex/jobs/8946343002?gh_jid=8946343002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 49  | 20d | SpaceX | [AI Tutor, Math - Temporary](https://boards.greenhouse.io/spacex/jobs/8946457002?gh_jid=8946457002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 49  | 20d | SpaceX | [AI Tutor, Biology - Temporary](https://boards.greenhouse.io/spacex/jobs/8962902002?gh_jid=8962902002) | Remote, United States | big_tech | unavailable | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 49  | 20d | Upper Peninsula Health Plan (UPHP) | [Health Data Analyst I](https://jobright.ai/jobs/info/6b0f14b97e6652edfa94e9e7?utm_campaign=Data%20Analysis&utm_source=1103) | Marquette, MI, United States | healthtech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
