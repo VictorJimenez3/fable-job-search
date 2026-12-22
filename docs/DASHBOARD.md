@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-22 20:57 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-22 21:35 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -122,7 +122,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 50  | 27d | Amazon | [Front-End Engineer](https://amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us) | Seattle, WA | big_tech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 50  | 28d | Mirantis | [AI Infrastructure & Platform Operations Engineer (remote in the EU)](https://jobs.smartrecruiters.com/Mirantis/744000163522969) | Riga | other | not classified as startup | likely | [posting](https://jobs.smartrecruiters.com/Mirantis/744000163522969) |
 | 50  | 28d | Sopra Steria | [Stage -  Développeur(se) Front-end React.js - Cybersécurité - Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000163393518) | Colomiers, Occitanie | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/SopraSteria1/744000163393518) |
-| 50  | 28d | Intuitive | [Software Engineer](https://jobs.smartrecruiters.com/Intuitive/744000163330078) | Sunnyvale, CA | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000163330078) |
+| 50  | 29d | Intuitive | [Software Engineer](https://jobs.smartrecruiters.com/Intuitive/744000163330078) | Sunnyvale, CA | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000163330078) |
 | 50  | 29d | Keysight Technologies | [Machine Learning Engineer - Reinforcement Learning & Optimization](https://jobs.keysight.com/jobs/56742?icims=1&lang=en-us) | Loveland, CO | other | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 50  | 29d | Viridien | [Machine Learning Researcher - Seismic Foundation Models](https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586) | Houston, TX | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 50  | 29d | EPAM Systems | [Junior Backend / Full-Stack Track Developer (AI-Driven)](https://careers.epam.com/en/vacancy/junior-backend-full-stack-track-developer-ai-driven-blteqdxi1tll2pm43yu_en) | 2 locations Dallas, TX Irving, TX | other | unavailable | likely | [Headcount Labs engineering jobs](https://raw.githubusercontent.com/HeadcountLabs/entry-level-jobs/main/README.md) |
