@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-22 15:12 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-22 15:50 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -143,7 +143,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 49  | 21d | Upper Peninsula Health Plan (UPHP) | [Health Data Analyst I](https://jobright.ai/jobs/info/6b0f14b97e6652edfa94e9e7?utm_campaign=Data%20Analysis&utm_source=1103) | Marquette, MI, United States | healthtech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 49  | 21d | Pfizer | [Data Science Associate - Global Commercial Analytics](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1) | NYC | healthtech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 49  | 21d | Pfizer | [Data Science Associate - Global Commercial Analytics](https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708) | NYC | healthtech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 49  | 21d | Intuitive | [Territory Sales Associate - Boston, MA](https://jobs.smartrecruiters.com/Intuitive/744000164331564) | Boston, MA | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000164331564) |
+| 49  | 22d | Intuitive | [Territory Sales Associate - Boston, MA](https://jobs.smartrecruiters.com/Intuitive/744000164331564) | Boston, MA | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000164331564) |
 | 49  | 22d | Finni Health (YC W23) | [Full-Stack Software Developer 2](https://jobright.ai/jobs/info/6983524301214b4cdacafd41?utm_campaign=Software%20Engineering&utm_source=1103) | Remote (US; CA) | healthtech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 49  | 27d | Mirantis | [AI Infrastructure & Platform Operations Engineer (remote in the EU)](https://jobs.smartrecruiters.com/Mirantis/744000163523304) | Barcelona, CT | other | not classified as startup | likely | [posting](https://jobs.smartrecruiters.com/Mirantis/744000163523304) |
 | 49  | 27d | Mirantis | [AI Infrastructure & Platform Operations Engineer (remote in the EU)](https://jobs.smartrecruiters.com/Mirantis/744000163523349) | Prague, Prague | other | not classified as startup | likely | [posting](https://jobs.smartrecruiters.com/Mirantis/744000163523349) |
