@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-22 15:50 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-22 16:28 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -57,7 +57,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 69  | 29d | OpenAI | [Research Engineer / Research Scientist, Health](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) |
 | 69  | 29d | OpenAI | [Research Engineer / Research Scientist, Post-Training — Collective Ali](https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281) |
 | 68  | ? | JND | [\[Entry Level\] Talent & Culture Analyst - HR Strategy, People Analyti](https://zapply.jobs/l/d/breezy-jnd-inc-644f48be89b8?s=gh-new-grad-data-science-jobs-2027) | Plano, Texas | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
-| 68  | 28d | Vanasse Hangen Brustlin | [Entry Level Transportation Safety Analyst](https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false) | Washington, DC | other | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 68  | 29d | Vanasse Hangen Brustlin | [Entry Level Transportation Safety Analyst](https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false) | Washington, DC | other | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 67  | ? | BMO | [Business and Process Analyst (New or Recent Graduate Opportunity) -  I](https://zapply.jobs/l/d/workday-bmo-external-R260031118?s=gh-new-grad-data-science-jobs-2027) | Chicago, IL, USA | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 66  | 28d | Cybernetic Labs | [Technical Recruiter - New Grad](https://jobs.ashbyhq.com/netic/12588fb6-77c3-41fe-b1bf-56f05e00bd8c) | San Francisco | other | early-stage startup | likely | [posting](https://jobs.ashbyhq.com/netic/12588fb6-77c3-41fe-b1bf-56f05e00bd8c) |
 | 66  | 29d | GlobalFoundries | [Analyst New Grad - Data Systems and Automation](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Analyst--Data-Systems-and-Automation--2027-New-College-Graduate--_JR-2604458) | Austin, TX | other | not classified as startup | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
