@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-22 00:40 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-22 00:55 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -53,7 +53,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 73  | 20d | Synteq | [Engineering role (HN Who is Hiring): Synteq | Junior Network Administr](https://news.ycombinator.com/item?id=50717722) |  | other | unavailable | no-history | [Hacker News Who Is Hiring](https://news.ycombinator.com/item?id=50716606) |
 | 72  | 20d | Coreintels | [New Grad: Software Engineer](https://go.vansh.nyc/1NP) | Remote | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 71  | 27d | Datalab USA | [Production Programmer – Entry Level SQL Developer](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply) | Germantown, MD | other | early-stage startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 69  | 26d | Veeva Systems | [New Grad 2027: Associate Software Engineer](https://go.vansh.nyc/1IJ) | Raleigh, NC | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 69  | 27d | Veeva Systems | [New Grad 2027: Associate Software Engineer](https://go.vansh.nyc/1IJ) | Raleigh, NC | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 69  | 29d | OpenAI | [Research Engineer / Research Scientist, Health](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948) |
 | 69  | 29d | OpenAI | [Research Engineer / Research Scientist, Post-Training — Collective Ali](https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281) |
 | 68  | ? | JND | [\[Entry Level\] Talent & Culture Analyst - HR Strategy, People Analyti](https://zapply.jobs/l/d/breezy-jnd-inc-644f48be89b8?s=gh-new-grad-data-science-jobs-2027) | Plano, Texas | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
