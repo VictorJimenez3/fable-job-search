@@ -29825,7 +29825,7 @@
   "last_ok": 0,
   "name": "NCR Voyix",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "ncr"
@@ -32202,7 +32202,7 @@
   "last_ok": 0,
   "name": "Ryder System",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "ryder"
@@ -32460,6 +32460,22 @@
   "sector": "",
   "status": "active",
   "token": "sedgwick"
+ },
+ "workday:selfhelp:SELF_HELP_CAREERS": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd108",
+   "site": "SELF_HELP_CAREERS"
+  },
+  "failures": 0,
+  "first_seen": 1797922955,
+  "last_ok": 1797922956,
+  "name": "Self-Help Credit Union",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "selfhelp"
  },
  "workday:selinc:SEL": {
   "ats": "workday",
