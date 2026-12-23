@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-23 11:31 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-23 13:53 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -148,13 +148,13 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 52  | 28d | SpaceX | [Embedded Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8960569002?gh_jid=8960569002) | Hawthorne, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 52  | 28d | Stripe | [Infrastructure Engineer, Workflow Engine](https://stripe.com/jobs/search?gh_jid=8414532) | Seattle, WA  | fintech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/stripe) |
 | 52  | 29d | CapTech Consulting | [Machine Learning / Data Science Engineer ](https://jobs.smartrecruiters.com/CapTechConsulting/744000163304559) | Richmond, VA | other | unavailable | no-history | [posting](https://jobs.smartrecruiters.com/CapTechConsulting/744000163304559) |
-| 52  | 29d | Intuitive | [da Vinci Clinical Sales Associate (m/f/d)](https://jobs.smartrecruiters.com/Intuitive/744000163210889) | Koblenz, RP | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000163210889) |
-| 52  | 29d | Intuitive | [da Vinci Clinical Sales Associate (m/f/d)](https://jobs.smartrecruiters.com/Intuitive/744000163210729) | Aachen, NRW | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000163210729) |
-| 52  | 29d | Intuitive | [da Vinci Clinical Sales Associate (m/f/d)](https://jobs.smartrecruiters.com/Intuitive/744000163210529) | Limburg, HE | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000163210529) |
 | 51  | 21d | SpaceX | [Data Engineer, Marketing](https://boards.greenhouse.io/spacex/jobs/8946048002?gh_jid=8946048002) | San Francisco, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 51  | 23d | Amazon | [Data Engineer, APM Video Science ](https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science) | New York, New York, USA | big_tech | not classified as startup | likely | [posting](https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science) |
 | 51  | 24d | SpaceX | [Full Stack Engineer, Flight Software](https://jobright.ai/jobs/info/6a970608d13b4819f39de986?utm_campaign=Software%20Engineering&utm_source=1103) | Hawthorne, CA, United States | big_tech | not classified as startup | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 51  | 25d | Stripe | [Software Engineer, Full Stack Atlas](https://stripe.com/jobs/search?gh_jid=8421000) | South San Francisco, CA | fintech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/stripe) |
 | 50  | 21d | Infleqtion | [Associate Machine Learning Engineer](https://apply.workable.com/coldquanta/j/F1497F18F3/apply) | Chicago, IL | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 50  | 22d | Vertiv | [Sales Data Science & AI Enablement Analyst](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284970) | Westerville, OH, United States | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 50  | 22d | ByteDance | [Software Engineer, Distributed Storage](https://jobright.ai/jobs/info/6b0f152c7e6652edfa94ea4f?utm_campaign=Software%20Engineering&utm_source=1103) | San Jose, CA, United States | big_tech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
+| 50  | 22d | Western Digital | [MRAM Materials Research Engineer](https://jobs.smartrecruiters.com/WesternDigital/744000164396419) | San Jose, CA | other | unavailable | likely | [posting](https://jobs.smartrecruiters.com/WesternDigital/744000164396419) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
