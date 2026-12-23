@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-23 14:40 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-23 15:18 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -79,7 +79,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 59  | ? | Apple | [Data Science, Conversion Optimization, Apple Retail Online](https://zapply.jobs/l/d/apple-200696094?s=gh-new-grad-data-science-jobs-2027) | Cupertino | big_tech | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 59  | 29d | SpaceX | [Software Engineer, Ground Network (Starlink)](https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002) | Redmond, WA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 58  | 28d | OpenAI | [Software Engineer, Full Stack — ChatGPT Voice](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) | San Francisco | ai_lab | not classified as startup | no-history | [posting](https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22) |
-| 57  | 29d | Anthropic | [Software Engineer, Model-to-Product Behavior Engineering](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) | San Francisco, CA | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 56  | 21d | SpaceX | [Flight Software Engineer (Starlink Mobile) ](https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002) | Redmond, WA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 56  | 22d | SpaceX | [Software Engineer, Safety](https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 56  | 22d | SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) | New York City, NY | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
@@ -152,9 +151,10 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 51  | 23d | Amazon | [Data Engineer, APM Video Science ](https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science) | New York, New York, USA | big_tech | not classified as startup | likely | [posting](https://www.amazon.jobs/en/jobs/10617195/data-engineer-apm-video-science) |
 | 51  | 24d | SpaceX | [Full Stack Engineer, Flight Software](https://jobright.ai/jobs/info/6a970608d13b4819f39de986?utm_campaign=Software%20Engineering&utm_source=1103) | Hawthorne, CA, United States | big_tech | not classified as startup | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 51  | 25d | Stripe | [Software Engineer, Full Stack Atlas](https://stripe.com/jobs/search?gh_jid=8421000) | South San Francisco, CA | fintech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/stripe) |
-| 50  | 21d | Infleqtion | [Associate Machine Learning Engineer](https://apply.workable.com/coldquanta/j/F1497F18F3/apply) | Chicago, IL | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 50  | 22d | Infleqtion | [Associate Machine Learning Engineer](https://apply.workable.com/coldquanta/j/F1497F18F3/apply) | Chicago, IL | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 50  | 22d | Vertiv | [Sales Data Science & AI Enablement Analyst](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284970) | Westerville, OH, United States | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 50  | 22d | ByteDance | [Software Engineer, Distributed Storage](https://jobright.ai/jobs/info/6b0f152c7e6652edfa94ea4f?utm_campaign=Software%20Engineering&utm_source=1103) | San Jose, CA, United States | big_tech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 50  | 22d | Western Digital | [MRAM Materials Research Engineer](https://jobs.smartrecruiters.com/WesternDigital/744000164396419) | San Jose, CA | other | unavailable | likely | [posting](https://jobs.smartrecruiters.com/WesternDigital/744000164396419) |
+| 50  | 23d | Olivia Hospital & Clinic | [Application Analyst and Developer - Epic Cadence and Referrals](https://jobright.ai/jobs/info/6b0d763b2964016d6f965fd5?utm_campaign=Software%20Engineering&utm_source=1103) | Bloomington, MN, United States | healthtech | not classified as startup | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
