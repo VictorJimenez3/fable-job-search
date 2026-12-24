@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-24 22:59 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-24 23:03 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -70,8 +70,8 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 59  | ? | Apple | [Data Science, Conversion Optimization, Apple Retail Online](https://zapply.jobs/l/d/apple-200696094?s=gh-new-grad-data-science-jobs-2027) | Cupertino | big_tech | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 56  | 23d | SpaceX | [Flight Software Engineer (Starlink Mobile) ](https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002) | Redmond, WA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 56  | 23d | SpaceX | [Software Engineer, Safety](https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
-| 56  | 23d | SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) | New York City, NY | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
-| 56  | 23d | SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
+| 56  | 24d | SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) | New York City, NY | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
+| 56  | 24d | SpaceX | [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 55  | 23d | SpaceX | [Infrastructure Security Engineer, Bare Metal & Platform](https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002) | Seattle, WA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 55  | 23d | SpaceX | [Infrastructure Security Engineer, Bare Metal & Platform](https://boards.greenhouse.io/spacex/jobs/8956991002?gh_jid=8956991002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 55  | 23d | SpaceX | [Infrastructure Security Engineer, Bare Metal & Platform](https://boards.greenhouse.io/spacex/jobs/8956989002?gh_jid=8956989002) | New York City, NY | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
