@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-24 00:25 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-24 00:37 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -18,7 +18,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 75 ⭐ | 21d | Persimmons.ai | [New Grad: Silicon Design Engineer (AI-Driven)](https://go.vansh.nyc/1OG) | San Jose, CA | ai_lab | early-stage startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 75 ⭐ | 27d | Scout AI | [New Grad 2027: AI Engineer, AI/ML and Agent Harnessing](https://go.vansh.nyc/1K3) | Sunnyvale, CA | ai_lab | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 75 ⭐ | 28d | Scout AI | [AI Engineer New Grad - AI/ML and Agent Harnessing](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true) | Sunnyvale, CA | ai_lab | not classified as startup | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
-| 74  | 29d | Philips | [New Grad 2027: AI & Analytics Associate](https://go.vansh.nyc/1HL) | Nashville, TN | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 73  | 24d | Rivet Industries | [Software Engineer, XR Team (New Grads) ](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | Bellevue, WA | other | early-stage startup | likely | [posting](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) |
 | 73  | 27d | M&T Bank | [New Grad 2027: Technology Development Program - Software Engineering (](https://go.vansh.nyc/1Ln) | Buffalo, NY | fintech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | ? | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://zapply.jobs/l/d/greenhouse-newsbreak-4700278006?s=gh-new-grad-data-science-jobs-2027) | Mountain View, California,... | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
@@ -156,5 +155,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 50  | 24d | HealthPartners | [Application Analyst and Developer - Epic Cadence and Referrals](https://jobright.ai/jobs/info/6b0d6cd2621caf01dbd9bbe6?utm_campaign=Software%20Engineering&utm_source=1103) | Bloomington, MN, United States | healthtech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 50  | 24d | Amery Hospital & Clinic | [Application Analyst and Developer - Epic Cadence and Referrals](https://jobright.ai/jobs/info/6b0d6de22899ca384738771e?utm_campaign=Software%20Engineering&utm_source=1103) | Bloomington, MN, United States | healthtech | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 50  | 25d | Voya Financial | [IM Entry Level Analyst Program - Product Management Analyst](https://jobright.ai/jobs/info/6b0dde7cf91499900ee5a461?utm_campaign=Product%20Management&utm_source=1103) | New York, NY, United States | other | unavailable | no-history | [Jobright Product Management new-grad board](https://github.com/jobright-ai/2026-Product-Management-New-Grad) |
+| 50  | 28d | Weekday AI | [AI Data Contributor](https://apply.workable.com/weekday-1/j/FE232C4F67/apply) | Remote in USA | ai_lab | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
