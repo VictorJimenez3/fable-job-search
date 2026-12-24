@@ -1,11 +1,11 @@
 {
  "events": [
   {
-   "at": "2026-12-23T15:17:15+00:00",
+   "at": "2026-12-24T15:08:13+00:00",
    "completion_tokens": 0,
-   "detail": "ReadTimeout: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Read timed out. (read timeout=150)",
+   "detail": "CallFailure: HTTP 404: {'status': 404, 'title': 'Not Found', 'detail': \"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15':",
    "endpoint": "nvidia:nemotron",
-   "latency_ms": 150174,
+   "latency_ms": 209,
    "max_tokens": 900,
    "model": "nvidia/nemotron-3-ultra-550b-a55b",
    "prompt_chars": 1911,
@@ -14,11 +14,11 @@
    "task": "company_research"
   },
   {
-   "at": "2026-12-23T15:17:15+00:00",
+   "at": "2026-12-24T15:08:13+00:00",
    "completion_tokens": 0,
    "detail": "CallFailure: HTTP 410: {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'z-ai/glm-5.2' has r",
    "endpoint": "nvidia:glm",
-   "latency_ms": 139,
+   "latency_ms": 137,
    "max_tokens": 900,
    "model": "z-ai/glm-5.2",
    "prompt_chars": 1911,
@@ -27,75 +27,34 @@
    "task": "company_research"
   },
   {
-   "at": "2026-12-23T15:17:16+00:00",
+   "at": "2026-12-24T15:08:13+00:00",
    "completion_tokens": 0,
    "detail": "CallFailure: HTTP 410: {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'deepseek-ai/deepsee",
    "endpoint": "nvidia:deepseek",
-   "latency_ms": 160,
+   "latency_ms": 143,
    "max_tokens": 900,
    "model": "deepseek-ai/deepseek-v4-pro",
-   "prompt_chars": 3592,
+   "prompt_chars": 1991,
    "prompt_tokens": 0,
    "status": "error",
    "task": "company_research"
   },
   {
-   "at": "2026-12-23T15:17:16+00:00",
+   "at": "2026-12-24T15:08:13+00:00",
    "completion_tokens": 0,
    "detail": "CallFailure: HTTP 410: {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'moonshotai/kimi-k2.",
    "endpoint": "nvidia:kimi",
-   "latency_ms": 165,
+   "latency_ms": 85,
    "max_tokens": 900,
    "model": "moonshotai/kimi-k2.6",
-   "prompt_chars": 3592,
+   "prompt_chars": 1991,
    "prompt_tokens": 0,
    "status": "error",
    "task": "company_research"
   }
  ],
- "generated_at": 1798039038,
+ "generated_at": 1798124896,
  "history": [
-  {
-   "generated_at": 1795462238,
-   "logical_calls": 6,
-   "models": {
-    "nvidia:deepseek": {
-     "errors": 1,
-     "model": "deepseek-ai/deepseek-v4-pro",
-     "ok": 0,
-     "requests": 1,
-     "tokens": 0
-    },
-    "nvidia:glm": {
-     "errors": 1,
-     "model": "z-ai/glm-5.2",
-     "ok": 0,
-     "requests": 1,
-     "tokens": 0
-    },
-    "nvidia:kimi": {
-     "errors": 1,
-     "model": "moonshotai/kimi-k2.6",
-     "ok": 0,
-     "requests": 1,
-     "tokens": 0
-    },
-    "nvidia:nemotron": {
-     "errors": 1,
-     "model": "nvidia/nemotron-3-ultra-550b-a55b",
-     "ok": 0,
-     "requests": 1,
-     "tokens": 1770
-    }
-   },
-   "provider": "nvidia-router",
-   "requests": 4,
-   "task_calls": {
-    "company_research": 3,
-    "discovery": 1,
-    "quality": 2
-   }
-  },
   {
    "generated_at": 1795547238,
    "logical_calls": 7,
@@ -1284,13 +1243,54 @@
     "discovery": 1,
     "quality": 2
    }
+  },
+  {
+   "generated_at": 1798124896,
+   "logical_calls": 7,
+   "models": {
+    "nvidia:deepseek": {
+     "errors": 1,
+     "model": "deepseek-ai/deepseek-v4-pro",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    },
+    "nvidia:glm": {
+     "errors": 1,
+     "model": "z-ai/glm-5.2",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    },
+    "nvidia:kimi": {
+     "errors": 1,
+     "model": "moonshotai/kimi-k2.6",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    },
+    "nvidia:nemotron": {
+     "errors": 1,
+     "model": "nvidia/nemotron-3-ultra-550b-a55b",
+     "ok": 0,
+     "requests": 1,
+     "tokens": 0
+    }
+   },
+   "provider": "nvidia-router",
+   "requests": 4,
+   "task_calls": {
+    "company_research": 3,
+    "discovery": 1,
+    "quality": 3
+   }
   }
  ],
  "limits": {
   "logical_calls": 8,
   "requests": 12
  },
- "logical_calls": 6,
+ "logical_calls": 7,
  "models": {
   "nvidia:deepseek": {
    "errors": 1,
@@ -1326,6 +1326,6 @@
  "task_calls": {
   "company_research": 3,
   "discovery": 1,
-  "quality": 2
+  "quality": 3
  }
 }
