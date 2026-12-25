@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-25 00:30 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-25 01:07 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -45,7 +45,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 75 ⭐ | 24d | Johns Hopkins Applied Physics Laborato | [Mission Modeling Analyst New Grad](https://careers.jhuapl.edu/jobs/61041?icims=1&lang=en-us) | Laurel, MD | other | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 73  | 23d | Synteq | [Engineering role (HN Who is Hiring): Synteq | Junior Network Administr](https://news.ycombinator.com/item?id=50717722) |  | other | unavailable | no-history | [Hacker News Who Is Hiring](https://news.ycombinator.com/item?id=50716606) |
 | 72  | 23d | Coreintels | [New Grad: Software Engineer](https://go.vansh.nyc/1NP) | Remote | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 69  | 29d | Veeva Systems | [New Grad 2027: Associate Software Engineer](https://go.vansh.nyc/1IJ) | Raleigh, NC | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 68  | ? | JND | [\[Entry Level\] Talent & Culture Analyst - HR Strategy, People Analyti](https://zapply.jobs/l/d/breezy-jnd-inc-644f48be89b8?s=gh-new-grad-data-science-jobs-2027) | Plano, Texas | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 67  | ? | BMO | [Business and Process Analyst (New or Recent Graduate Opportunity) -  I](https://zapply.jobs/l/d/workday-bmo-external-R260031118?s=gh-new-grad-data-science-jobs-2027) | Chicago, IL, USA | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 64  | 22d | SpaceX | [AI Tutor, Spanish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946170002?gh_jid=8946170002) | Remote, United States | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
@@ -156,5 +155,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 48  | 23d | Qualcomm | [Machine Learning Engineer](https://go.vansh.nyc/1P8) | San Diego, CA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 48  | 24d | DTPM, Inc. | [Junior Full Stack Developer (Remote, PHP and C#/.NET](https://jobright.ai/jobs/info/6b0f037fbfbd3c7230fb54a7?utm_campaign=Software%20Engineering&utm_source=1103) | United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 48  | 24d | Nielsen | [Pre-Sales FDE - AI Solutions (Gracenote Division)](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017136087) | Remote, Remote | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017136087) |
+| 48  | 24d | Anduril | [Multinational Digital Infrastructure - Full Stack SW Eng. (US)](https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007) | Boston, Massachusetts, United States | big_tech | not classified as startup | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/andurilindustries) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
