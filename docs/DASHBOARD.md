@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-25 19:52 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-25 20:01 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -74,7 +74,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 55  | 24d | SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 55  | 24d | SpaceX | [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002) | Hawthorne, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 55  | 24d | SpaceX | [Software Engineer, Evaluation Infrastructure](https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
-| 55  | 27d | Stripe | [Software Engineer, Backend ](https://stripe.com/jobs/search?gh_jid=8421387) | South San Francisco, CA | fintech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/stripe) |
+| 55  | 28d | Stripe | [Software Engineer, Backend ](https://stripe.com/jobs/search?gh_jid=8421387) | South San Francisco, CA | fintech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/stripe) |
 | 55  | 28d | Stripe | [Software Engineer, Reporting Platform](https://stripe.com/jobs/search?gh_jid=8421367) | New York, NY | fintech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/stripe) |
 | 54  | 24d | Notion | [Software Engineer, Web Infrastructure](https://jobright.ai/jobs/info/6af1f8bf905985ccaa407246?utm_campaign=Software%20Engineering&utm_source=1103) | San Francisco, CA, United States | big_tech | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 54  | 29d | LSEG | [AI Product & Business Graduate Associate](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/AI-Product---Business-Graduate-Associate_R0125574) | NYC | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
