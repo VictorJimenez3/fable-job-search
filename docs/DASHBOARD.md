@@ -1,6 +1,6 @@
 # 🎯 Job Radar — live dashboard
 
-_Last run: **2026-12-25 15:15 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1598 stored** · new this run: **0** · alerts this run: **0**_
+_Last run: **2026-12-25 15:42 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1598 stored** · new this run: **3** · alerts this run: **1**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -17,13 +17,15 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 80 ⭐ | 23d | Tesla | [Hardware Validation Engineer Intern](https://www.tesla.com/careers/search/job/291638) | Palo Alto, CA | consumer_manufacturing | simplify |
 | 79 ⭐ | 1d | INTERA | [Environmental Science Intern - Data Management & Technology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) | Richland, WA | other | simplify |
 | 79 ⭐ | 2d | Tesla | [Cell Engineer Intern - Cell Qualification, Fleet Analysis](https://www.tesla.com/careers/search/job/293429) | Palo Alto, CA | consumer_manufacturing | simplify |
+| 79 ⭐ | 3d | Takeda | [Deviation Data Analysis and Continuous Improvement Intern](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) | Brooklyn Park, MN | other | simplify |
 | 79 ⭐ | 9d | Corcept Therapeutics | [Data Science & Engineering Intern - Market Planning & Operations](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Redwood City, CA | pharma_biotech | simplify |
 | 79 ⭐ | 14d | Tactile Medical | [Integration Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) | Minneapolis, MN | pharma_biotech | simplify |
 | 79 ⭐ | 17d | ZOLL Medical | [Test Development Engineering Co-op](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956) | Chelmsford, MA | pharma_biotech | simplify |
 | 77 ⭐ | 3d | Micron Technology | [System Engineer Intern - HBM](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704) | Boise, ID | semiconductors | simplify |
 | 77 ⭐ | 4d | Microchip Technology | [Engineering Intern - Product Validation](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) | Chandler, AZ | semiconductors | simplify |
 | 77 ⭐ | 4d | ASML | [Algorithm Apps Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) | San Jose, CA | semiconductors | simplify |
-| 76 ⭐ | 15h | Dedicated Computing | [Component Engineering Intern - BOM Change and Lifecycle](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) | Waukesha, WI | other | simplify |
+| 76 ⭐ | 4h | Stanford University | [Cryogenic Electronics Intern](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201974) | Menlo Park, CA | other | simplify |
+| 76 ⭐ | 16h | Dedicated Computing | [Component Engineering Intern - BOM Change and Lifecycle](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) | Waukesha, WI | other | simplify |
 | 76 ⭐ | 7d | Dominion Energy | [Data Platform Engineer Intern](https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors) | Richmond, VA | energy | simplify |
 | 76 ⭐ | 8d | Monolithic Power Systems | [iOS / iPadOS Engineer Intern](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190) | San Jose, CA | energy | simplify |
 | 75 ⭐ | 9d | ASML | [Optical Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--optical-engineer_J-00355461) | San Jose, CA | semiconductors | simplify |
@@ -79,6 +81,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 4d | Analog Devices | [Systems Integration Engineering Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) | Wilmington, MA | other | simplify |
 | 66  | 4d | Centific | [Technical Intern](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1) | Remote in USA | other | simplify |
 | 66  | 4d | Baxter International | [R&D Intern - Electrical Engineering](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) | Round Lake, IL | other | simplify |
+| 66  | 4d | Plexus | [Digital Engineer Intern](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Digital-Engineer--Fall-2027-_R041064) | Neenah, WI | other | simplify |
 | 66  | 5d | Astera Labs | [Signal Integrity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | San Jose, CA | other | simplify |
 | 66  | 6d | Forward Networks | [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | Santa Clara, CA | other | simplify |
 | 66  | 6d | DensityAI | [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | other | simplify |
@@ -99,7 +102,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 64  | 8d | SAAZ Micro | [Engineer Intern](https://saaz.bamboohr.com/careers/56/) | Camarillo, CA | other | simplify |
 | 64  | 8d | Synopsys | [R&D Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20028) | Sunnyvale, CA | other | simplify |
 | 64  | 8d | Amtrak | [System Engineer Intern](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) | Wilmington, DE | other | simplify |
-| 64  | 8d | Keysight Technologies | [Application Engineer Intern](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) | Santa Rosa, CA | other | simplify |
+| 64  | 9d | Keysight Technologies | [Application Engineer Intern](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) | Santa Rosa, CA | other | simplify |
 | 64  | 9d | onsemi | [Semiconductor Device Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) | Scottsdale, AZ | other | simplify |
 | 64  | 9d | General Dynamics Mission Systems | [Electrical Engineer Intern](https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false) | Scottsdale, AZ | other | simplify |
 | 64  | 9d | Crane Co. | [Test Engineer Intern - Electrical Test](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) | Burbank, CA | other | simplify |
@@ -153,8 +156,5 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 64  | 16d | Crane Co. | [Systems Engineering Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) | Lynnwood, WA | other | simplify |
 | 64  | 16d | Persona AI | [Perception Engineer Intern](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) | Houston, TX | other | simplify |
 | 64  | 16d | General Dynamics Mission Systems | [Test Automation Engineering Intern](https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false) | Scottsdale, AZ | other | simplify |
-| 64  | 16d | Amazon | [ASIC Engineer Intern](https://amazon.jobs/en/jobs/10532796/asic-engineer) | Cupertino, CA | other | simplify |
-| 64  | 16d | Western Digital | [HDD Test Engineer Intern](https://jobs.smartrecruiters.com/WesternDigital/744000166076864) | San Jose, CA | other | simplify |
-| 64  | 16d | Ambiq | [Analog Engineer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) | Austin, TX | other | simplify |
 
 _150 roles shown (score ≥ 42, posted ≤30d)._
