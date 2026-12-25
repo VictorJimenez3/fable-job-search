@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-25 14:29 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-25 15:06 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
