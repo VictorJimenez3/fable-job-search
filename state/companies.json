@@ -16232,6 +16232,22 @@
   "status": "active",
   "token": "ebcs"
  },
+ "oracle_orc:ebfr:jobs": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "ebfr.fa.us2.oraclecloud.com",
+   "site": "jobs"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "last_ok": 1798231949,
+  "name": "Oceaneering",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "ebfr"
+ },
  "oracle_orc:ebgj:CX_1": {
   "ats": "oracle_orc",
   "extra": {
@@ -16376,6 +16392,22 @@
   "status": "active",
   "token": "ecnf"
  },
+ "oracle_orc:ecqf:IpsosCareers": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "ecqf.fa.em2.oraclecloud.com",
+   "site": "IpsosCareers"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "last_ok": 1798231948,
+  "name": "Ipsos",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "ecqf"
+ },
  "oracle_orc:ecvz:CX_1": {
   "ats": "oracle_orc",
   "extra": {
@@ -16454,6 +16486,22 @@
   "sector": "",
   "status": "active",
   "token": "edmn"
+ },
+ "oracle_orc:edqo:CX_3001": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "edqo.fa.us2.oraclecloud.com",
+   "site": "CX_3001"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "last_ok": 1798231953,
+  "name": "ITC Holdings",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "edqo"
  },
  "oracle_orc:edqv:CX": {
   "ats": "oracle_orc",
@@ -16677,6 +16725,22 @@
   "sector": "",
   "status": "active",
   "token": "egay"
+ },
+ "oracle_orc:egmn:Harmonic": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "egmn.fa.us2.oraclecloud.com",
+   "site": "Harmonic"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "last_ok": 1798231952,
+  "name": "Harmonic",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "egmn"
  },
  "oracle_orc:egsd:CX": {
   "ats": "oracle_orc",
@@ -17172,6 +17236,22 @@
   "status": "active",
   "token": "encd"
  },
+ "oracle_orc:eodr:CX_1001": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "eodr.fa.us2.oraclecloud.com",
+   "site": "CX_1001"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "last_ok": 1798231949,
+  "name": "Tenet Healthcare",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "eodr"
+ },
  "oracle_orc:eofe:CX_1001": {
   "ats": "oracle_orc",
   "extra": {
@@ -17280,6 +17360,22 @@
   "sector": "",
   "status": "active",
   "token": "ewvl"
+ },
+ "oracle_orc:fa-elhu-saasfaprod1:CX": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "last_ok": 1798231951,
+  "name": "Mapei",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "fa-elhu-saasfaprod1"
  },
  "oracle_orc:fa-elzs-saasfaprod1:CX": {
   "ats": "oracle_orc",
@@ -17392,6 +17488,22 @@
   "sector": "",
   "status": "active",
   "token": "fa-ertb-saasfaprod1"
+ },
+ "oracle_orc:fa-esbv-saasfaprod1:CX_1": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "last_ok": 1798231950,
+  "name": "First Solar",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "fa-esbv-saasfaprod1"
  },
  "oracle_orc:fa-esgu-saasfaprod1:CX_1": {
   "ats": "oracle_orc",
@@ -23536,6 +23648,23 @@
   "sector": "",
   "status": "active",
   "token": "clarios"
+ },
+ "workday:claytonhomes:Vanderbilt": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "Vanderbilt"
+  },
+  "failures": 0,
+  "first_seen": 1798231947,
+  "invalidated_at": 1798231948,
+  "last_ok": 0,
+  "name": "Vanderbilt Mortgage and Finance",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "claytonhomes"
  },
  "workday:clearesult:CLEAResult_External_Careers": {
   "ats": "workday",
