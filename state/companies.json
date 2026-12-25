@@ -4219,6 +4219,19 @@
   "status": "active",
   "token": "primer"
  },
+ "ashby:primordiant": {
+  "ats": "ashby",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1798161484,
+  "last_ok": 1798161484,
+  "name": "Primordiant",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "primordiant"
+ },
  "ashby:pylon-labs": {
   "ats": "ashby",
   "extra": {},
@@ -26189,7 +26202,7 @@
   "last_ok": 0,
   "name": "Guardant Health",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "gh"
@@ -26571,7 +26584,7 @@
   "last_ok": 0,
   "name": "GSMA",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "gsma"
@@ -35176,6 +35189,23 @@
   "sector": "",
   "status": "active",
   "token": "viavisolutions"
+ },
+ "workday:vibrantz:vibrantzcareers": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd503",
+   "site": "vibrantzcareers"
+  },
+  "failures": 0,
+  "first_seen": 1798161484,
+  "invalidated_at": 1798161484,
+  "last_ok": 0,
+  "name": "Vibrantz Technologies",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "vibrantz"
  },
  "workday:visa:Visa": {
   "ats": "workday",
