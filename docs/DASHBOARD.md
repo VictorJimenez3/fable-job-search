@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-28 02:36 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-28 03:13 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -95,7 +95,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 53  | 28d | ByteDance | [Software Engineer (Multiple Positions)](https://jobright.ai/jobs/info/6b0da76d621caf01dbd9d1c6?utm_campaign=Software%20Engineering&utm_source=1103) | San Jose, CA, United States | big_tech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 52  | ? | NBCUniversal | [Media Tech: Data, AI & Machine Learning Internships – Summer 2027](https://zapply.jobs/l/d/sr-NBCUniversal3-744000160649935?s=gh-new-grad-data-science-jobs-2027) | Universal City, CA | other | not classified as startup | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 52  | ? | NBCUniversal | [Media Tech: Data, AI & Machine Learning Internships – Summer 2027](https://zapply.jobs/l/d/sr-NBCUniversal3-744000160650767?s=gh-new-grad-data-science-jobs-2027) | New York, NY | other | not classified as startup | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
-| 52  | 25d | ByteDance | [Software Engineer Graduate - Infrastructure Distributed Storage](https://jobs.bytedance.com/en/position/7714132455716948277/detail) | San Jose, CA | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 52  | 26d | ByteDance | [Software Engineer Graduate - Infrastructure Distributed Storage](https://jobs.bytedance.com/en/position/7714132455716948277/detail) | San Jose, CA | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 52  | 26d | Intuitive | [da Vinci Clinical Sales Associate (m/f/d)](https://jobs.smartrecruiters.com/Intuitive/744000164658857) | Paderborn, NRW | other | not classified as startup | no-history | [posting](https://jobs.smartrecruiters.com/Intuitive/744000164658857) |
 | 52  | 27d | SpaceX | [Embedded Software Engineer, Satellite Antenna (Starlink)](https://jobright.ai/jobs/info/6aea6206fc85f3a3943333a5?utm_campaign=Software%20Engineering&utm_source=1103) | Redmond, WA, United States | big_tech | not classified as startup | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 52  | 27d | SpaceX | [Software Engineer, Data Center](https://boards.greenhouse.io/spacex/jobs/8962670002?gh_jid=8962670002) | Memphis, TN | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
