@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-29 03:52 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-29 04:29 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -142,7 +142,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 47  | 29d | Intezra, Inc. | [Infrastructure Engineer](https://jobright.ai/jobs/info/6b0f9e94a82a4233599bc701?utm_campaign=Software%20Engineering&utm_source=1103) | Columbia, MD, United States | other | unavailable | no-history | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 46  | ? | UPS | [Data Analytics & Business Intelligence Supervisor - FLEX Location](https://zapply.jobs/l/d/phenom-ups-R26042673?s=gh-new-grad-data-science-jobs-2027) | ATLANTA, Georgia | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 46  | ? | General Atomics | [Research Statistician - Tracking and Estimation Theory](https://zapply.jobs/l/d/brassring-general-atomics-5234901?s=gh-new-grad-data-science-jobs-2027) | Charlottesville, Virginia | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
-| 46  | 26d | Anthropic | [Commercial Counsel, Product Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5494132008) | San Francisco, CA | New York City, NY | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
+| 46  | 27d | Anthropic | [Commercial Counsel, Product Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5494132008) | San Francisco, CA | New York City, NY | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 46  | 27d | Supabase | [Software Engineer - Pipelines](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) | Remote, Global | other | unavailable | no-history | [posting](https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d) |
 | 46  | 27d | AbbVie | [Warehouse Management Systems Engineer](https://jobs.smartrecruiters.com/AbbVie/3743990017169226) | North Chicago, IL | healthtech | not classified as startup | likely | [posting](https://jobs.smartrecruiters.com/AbbVie/3743990017169226) |
 | 46  | 27d | Anduril | [Fuel Systems Engineer, Missiles](https://boards.greenhouse.io/andurilindustries/jobs/5311791007?gh_jid=5311791007) | Costa Mesa, California, United States | big_tech | not classified as startup | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/andurilindustries) |
