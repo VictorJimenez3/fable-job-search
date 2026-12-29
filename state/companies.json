@@ -14559,6 +14559,19 @@
   "status": "active",
   "token": "colibrigroup"
  },
+ "lever:cologix": {
+  "ats": "lever",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1798532585,
+  "last_ok": 1798532586,
+  "name": "Cologix",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "cologix"
+ },
  "lever:color": {
   "ats": "lever",
   "extra": {},
@@ -24414,7 +24427,7 @@
   "last_ok": 0,
   "name": "CoxHealth",
   "origin": "harvest:simplify",
-  "probe_attempts": 1,
+  "probe_attempts": 2,
   "sector": "",
   "status": "invalid",
   "token": "coxhealth"
@@ -34790,7 +34803,7 @@
   "last_ok": 0,
   "name": "Trellix",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "trellix"
