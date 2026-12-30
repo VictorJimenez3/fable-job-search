@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-30 10:25 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-30 11:56 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -147,7 +147,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 46  | 29d | PowerSchool Group | [Associate Software Engineer](https://careers-powerschool.icims.com/jobs/53182/job?mobile=true&needsRedirect=false) | Plano, TX | edtech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 46  | 29d | Medtronic | [Quality Engineer I - Software (Surgical)](https://jobright.ai/jobs/info/6b0f3cb2f9455b0083ac03cd?utm_campaign=Software%20Engineering&utm_source=1103) | Lafayette, CO, United States | healthtech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 | 46  | 29d | Medtronic | [Quality Engineer I - Software (Surgical)](https://jobright.ai/jobs/info/6b0f1d8cbfbd3c7230fb67c9?utm_campaign=Software%20Engineering&utm_source=1103) | Lafayette, CO, United States | healthtech | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
-| 46  | 29d | Cloudflare | [Software Engineer, Developer and Agent Tools](https://boards.greenhouse.io/cloudflare/jobs/8417746?gh_jid=8417746) | Hybrid | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/cloudflare) |
 | 45  | ? | Integra FEC | [Junior Data Scientist](https://zapply.jobs/l/d/greenhouse-integra-5487065008?s=gh-new-grad-data-science-jobs-2027) | Austin, Texas | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 45  | ? | Caterpillar | [Digital Product Owner - Data Analytics](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000387651?s=gh-new-grad-data-science-jobs-2027) | Chicago Illinois | other | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 45  | ? | JPMorgan Chase | [Wealth Management Data Science Associate](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210807735?s=gh-new-grad-data-science-jobs-2027) | Columbus, OH, United States | fintech | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
@@ -156,5 +155,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 45  | 28d | Accenture | [Oracle Fusion Cloud - EPBCS Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4714045006?gh_jid=4714045006) | Washington, DC | other | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/accenturefederalservices) |
 | 45  | 29d | Meyer Distributing | [Junior Full Stack Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129) | Indianapolis, IN | other | unavailable | no-history | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 45  | 29d | Meyer Distributing | [Junior Full Stack Developer](https://go.vansh.nyc/1Nk) | Indianapolis, IN | other | unavailable | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
+| 45  | 29d | University of Alabama at Birmingham | [DATA SCIENTIST ASSISTANT](https://jobright.ai/jobs/info/6b0f776530338aab090ab501?utm_campaign=Data%20Analysis&utm_source=1103) | Greater Birmingham, Alabama Area | other | unavailable | likely | [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) |
 
 _150 roles shown (score ≥ 45, posted ≤30d)._
