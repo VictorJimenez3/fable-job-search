@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-30 19:36 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-30 19:41 UTC** · companies polled directly: **2478** (registry 2868) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -68,7 +68,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 53  | 29d | Apple | [Systems Software Engineer](https://jobs.apple.com/en-us/details/200695350) | San Diego, CA | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 53  | 29d | SpaceX | [Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002) | New York City, NY | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 53  | 29d | SpaceX | [Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
-| 53  | 29d | Amazon | [Software Developer Engineer](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) | San Jose, CA | big_tech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
+| 53  | 29d | Amazon | [Software Developer Engineer](https://amazon.jobs/en/jobs/10616800/software-dev-engineer) | San Jose, CA | big_tech | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 | 53  | 29d | SpaceX | [Security Engineer, GRC Federal Frameworks](https://boards.greenhouse.io/spacex/jobs/8957063002?gh_jid=8957063002) | Washington, DC | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 53  | 29d | SpaceX | [Security Engineer, GRC Federal Frameworks](https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002) | Palo Alto, CA | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 53  | 29d | SpaceX | [Security Engineer, GRC Federal Frameworks](https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002) | New York City, NY | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
