@@ -1,6 +1,6 @@
 # 🎯 Job Radar — live dashboard
 
-_Last run: **2026-12-30 03:00 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1621 stored** · new this run: **2** · alerts this run: **0**_
+_Last run: **2026-12-30 10:41 UTC** · companies polled directly: **0** (ChemE registry 9) · jobs tracked: **150 shown / 1611 stored** · new this run: **0** · alerts this run: **0**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -28,7 +28,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 77 ⭐ | 3d | MACOM | [Semiconductor Process & Device Failure Analysis Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) | Durham, NC | other | simplify |
 | 77 ⭐ | 7d | Micron Technology | [DRAM and Emerging Memory Test Development Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333) | Boise, ID | semiconductors | simplify |
 | 77 ⭐ | 8d | Takeda | [Deviation Data Analysis and Continuous Improvement Intern](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) | Brooklyn Park, MN | other | simplify |
-| 76 ⭐ | 3h | ENGIE | [Utility Performance Engineer Intern](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) | Iowa City, IA | other | simplify |
+| 76 ⭐ | 10h | ENGIE | [Utility Performance Engineer Intern](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) | Iowa City, IA | other | simplify |
 | 76 ⭐ | 1d | BAE Systems | [Technical Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) | United States | other | simplify |
 | 76 ⭐ | 1d | BAE Systems | [Technical Intern 4](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) | Manchester, NH | other | simplify |
 | 76 ⭐ | 1d | BAE Systems | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) | Manchester, NH | other | simplify |
@@ -62,7 +62,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 75 ⭐ | 29d | ASML | [Virtual Training Simulation Engineering Intern - Virtual Training Deve](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) | San Diego, CA | semiconductors | simplify |
 | 75 ⭐ | 29d | ASML | [Operational Efficiency Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669) | San Diego, CA | semiconductors | simplify |
 | 75 ⭐ | 29d | Applied Materials | [Quantum Technology Engineer Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) | Santa Clara, CA | semiconductors | simplify |
-| 73  | 12d | Central Arizona Project | [Data Science Intern - Water Resources](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) | Phoenix, AZ | other | simplify |
+| 73  | 13d | Central Arizona Project | [Data Science Intern - Water Resources](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) | Phoenix, AZ | other | simplify |
 | 73  | 21d | Tesla | [Systems Architecture Engineer Intern - LV Architecture](https://www.tesla.com/careers/search/job/291573) | Palo Alto, CA | consumer_manufacturing | simplify |
 | 73  | 23d | State of North Carolina | [Groundwater Quality Data & Visualization Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) | Raleigh, NC | other | simplify |
 | 73  | 23d | State of North Carolina | [Environmental Science Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) | North Carolina | other | simplify |
@@ -77,11 +77,11 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 71  | 29d | Paccar | [Electrical Validation Engineering Intern](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/?ats=successfactors) | Mount Vernon, WA | other | simplify |
 | 70  | 1d | TSC | [Computer Engineer Intern](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) | Plymouth, MA | other | simplify |
 | 70  | 1d | Spectral AI | [Hardware Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) | Dallas, TX | other | simplify |
-| 70  | 1d | ASRC Federal | [Electronics Technician Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276) | Michigan | other | simplify |
+| 70  | 2d | ASRC Federal | [Electronics Technician Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276) | Michigan | other | simplify |
 | 70  | 2d | HORIBA | [Technical Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) | United States | other | simplify |
 | 70  | 2d | Advantest | [Electrical Engineer Intern](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700) | San Jose, CA | other | simplify |
 | 70  | 2d | OceanFirst Bank | [Data and Engineering Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) | Red Bank, NJ | other | simplify |
-| 70  | 2d | CLEAR | [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848) | NYC | other | simplify |
+| 70  | 3d | CLEAR | [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848) | NYC | other | simplify |
 | 70  | 3d | Data Device Corporation | [Electrical Engineer Intern](https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply) | Poway, CA | other | simplify |
 | 70  | 3d | Brewer Science | [Electro-Mechanical Systems Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) | Strafford, MO | other | simplify |
 | 66  | 3d | Teradyne | [Mixed-Signal and Analog Circuit Design Engineer Intern](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors) | Agoura Hills, CA | other | simplify |
@@ -101,13 +101,13 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 66  | 3d | Redwire | [Hardware Engineering Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800) | Marlborough, MA | other | simplify |
 | 66  | 3d | Kimball International | [Information Technology Integration Engineer Intern](https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006) | Jasper, IN | other | simplify |
 | 66  | 3d | Hubbell | [Test Engineering Intern](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors) | St. Louis, MO | other | simplify |
-| 66  | 3d | Sephora | [Ecommerce Engineer Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors) | SF | other | simplify |
-| 66  | 3d | MIT Lincoln Laboratory | [Rapid Prototyping Electrical Engineer Co-op - Group](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors) | Lexington, MA | other | simplify |
-| 66  | 3d | MIT Lincoln Laboratory | [Optical Engineer Intern](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors) | Lexington, MA | other | simplify |
-| 66  | 3d | DZYNE Technologies | [Electrical Engineering Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272) | Irvine, CA | other | simplify |
-| 66  | 3d | Yazaki | [Electrical Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors) | Canton, MI | other | simplify |
-| 66  | 3d | Yazaki | [Electric Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors) | Canton, MI | other | simplify |
-| 66  | 3d | SPX Technologies | [Hardware / Systems Engineer Intern](https://careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300/?ats=successfactors) | Fremont, CA | other | simplify |
+| 66  | 4d | Sephora | [Ecommerce Engineer Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors) | SF | other | simplify |
+| 66  | 4d | MIT Lincoln Laboratory | [Rapid Prototyping Electrical Engineer Co-op - Group](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors) | Lexington, MA | other | simplify |
+| 66  | 4d | MIT Lincoln Laboratory | [Optical Engineer Intern](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors) | Lexington, MA | other | simplify |
+| 66  | 4d | DZYNE Technologies | [Electrical Engineering Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272) | Irvine, CA | other | simplify |
+| 66  | 4d | Yazaki | [Electrical Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors) | Canton, MI | other | simplify |
+| 66  | 4d | Yazaki | [Electric Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors) | Canton, MI | other | simplify |
+| 66  | 4d | SPX Technologies | [Hardware / Systems Engineer Intern](https://careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300/?ats=successfactors) | Fremont, CA | other | simplify |
 | 66  | 4d | Siemens | [Research Intern - Machine Learning for Electronics Design Automation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520) | Remote in USA | other | simplify |
 | 66  | 4d | Astera Labs | [Applications Engineer Intern - Custom Silicon](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA | other | simplify |
 | 66  | 4d | SMS group | [Systems Engineering Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58) | Pittsburgh, PA | other | simplify |
@@ -154,7 +154,7 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 64  | 11d | DensityAI | [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | Mountain View, CA | other | simplify |
 | 64  | 11d | Synopsys | [S&A Mechanical Intern](https://synopsys.avature.net/careers/JobDetail/20122) | Canonsburg, PA | other | simplify |
 | 64  | 11d | Teknor Apex Company | [Analytics Engineer Co-op](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17) | Pawtucket, RI | other | simplify |
-| 64  | 11d | Lux Aeterna | [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Denver, CO | other | simplify |
+| 64  | 12d | Lux Aeterna | [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Denver, CO | other | simplify |
 | 64  | 12d | Planet Labs | [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | SF | other | simplify |
 
 _150 roles shown (score ≥ 42, posted ≤30d)._
