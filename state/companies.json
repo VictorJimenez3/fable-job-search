@@ -17299,6 +17299,22 @@
   "status": "active",
   "token": "elvp"
  },
+ "oracle_orc:elxb:CX": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "elxb.fa.us2.oraclecloud.com",
+   "site": "CX"
+  },
+  "failures": 0,
+  "first_seen": 1798653781,
+  "last_ok": 1798653781,
+  "name": "DC Water",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "elxb"
+ },
  "oracle_orc:elxw:CX_1001": {
   "ats": "oracle_orc",
   "extra": {
@@ -25887,7 +25903,7 @@
   "last_ok": 0,
   "name": "FHLBank Topeka",
   "origin": "harvest:simplify",
-  "probe_attempts": 2,
+  "probe_attempts": 3,
   "sector": "",
   "status": "invalid",
   "token": "fhlbtopeka"
