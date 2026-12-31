@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-31 02:53 UTC** · companies polled directly: **2478** (registry 2875) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2026-12-31 03:30 UTC** · companies polled directly: **2478** (registry 2875) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -35,7 +35,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 60  | 28d | SpaceX | [AI Tutor, Irish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946177002?gh_jid=8946177002) | Remote, United States | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 60  | 29d | SpaceX | [AI Tutor, Humanities - Temporary](https://boards.greenhouse.io/spacex/jobs/8946343002?gh_jid=8946343002) | Remote, United States | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 60  | 29d | SpaceX | [AI Tutor, Math - Temporary](https://boards.greenhouse.io/spacex/jobs/8946457002?gh_jid=8946457002) | Remote, United States | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
-| 60  | 29d | SpaceX | [AI Tutor, Biology - Temporary](https://boards.greenhouse.io/spacex/jobs/8962902002?gh_jid=8962902002) | Remote, United States | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
 | 59  | ? | Apple | [Data Science, Conversion Optimization, Apple Retail Online](https://zapply.jobs/l/d/apple-200696094?s=gh-new-grad-data-science-jobs-2027) | Cupertino | big_tech | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 59  | ? | Lockheed Martin | [A/AI Machine Learning Engineering (junior career)](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478143379?s=gh-new-grad-data-science-jobs-2027) | Orlando, FL | other | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 59  | ? | Lockheed Martin | [A/AI Machine Learning Engineering Asc Mgr](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478158079?s=gh-new-grad-data-science-jobs-2027) | Shelton, CT | other | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
@@ -77,4 +76,4 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 45  | 29d | Post Holdings | [Business Intelligence Analyst](https://jobs.postholdings.com/jobs/34729?icims=1&lang=en-us) | Lakeville, MN | other | unavailable | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) · [Jobright new-grad GitHub board](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad)<br>[Jobright fallback](https://jobright.ai/jobs/info/6b0f29dd1878ab7c82032f08?utm_campaign=Data%20Analysis&utm_source=1103) |
 | 45  | 29d | Accenture | [Oracle Fusion Cloud - EPBCS Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4714045006?gh_jid=4714045006) | Washington, DC | other | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/accenturefederalservices) |
 
-_70 roles shown (score ≥ 45, posted ≤30d)._
+_69 roles shown (score ≥ 45, posted ≤30d)._
