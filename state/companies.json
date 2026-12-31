@@ -9916,6 +9916,19 @@
   "status": "invalid",
   "token": "mangroup"
  },
+ "greenhouse:marinomanagementllc": {
+  "ats": "greenhouse",
+  "extra": {},
+  "failures": 0,
+  "first_seen": 1798689218,
+  "last_ok": 1798689220,
+  "name": "Dalio Family Office",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "marinomanagementllc"
+ },
  "greenhouse:mavenclinic": {
   "ats": "greenhouse",
   "extra": {},
@@ -17280,6 +17293,22 @@
   "status": "active",
   "token": "elar"
  },
+ "oracle_orc:elhe:pro": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "elhe.fa.us8.oraclecloud.com",
+   "site": "pro"
+  },
+  "failures": 0,
+  "first_seen": 1798689218,
+  "last_ok": 1798689220,
+  "name": "Idaho National Laboratory",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "elhe"
+ },
  "oracle_orc:eljs:CX": {
   "ats": "oracle_orc",
   "extra": {
@@ -17469,6 +17498,22 @@
   "sector": "",
   "status": "active",
   "token": "eoje"
+ },
+ "oracle_orc:epej:ChurchEmployment": {
+  "ats": "oracle_orc",
+  "extra": {
+   "host": "epej.fa.us2.oraclecloud.com",
+   "site": "ChurchEmployment"
+  },
+  "failures": 0,
+  "first_seen": 1798689218,
+  "last_ok": 1798689221,
+  "name": "The Church of Jesus Christ of Latter-day Saints",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "active",
+  "token": "epej"
  },
  "oracle_orc:eppr:CX_2": {
   "ats": "oracle_orc",
@@ -34485,6 +34530,23 @@
   "sector": "",
   "status": "active",
   "token": "tencent"
+ },
+ "workday:tep:tep": {
+  "ats": "workday",
+  "extra": {
+   "host": "wd1",
+   "site": "tep"
+  },
+  "failures": 0,
+  "first_seen": 1798689218,
+  "invalidated_at": 1798689220,
+  "last_ok": 0,
+  "name": "Tucson Electric Power",
+  "origin": "harvest:simplify",
+  "probe_attempts": 1,
+  "sector": "",
+  "status": "invalid",
+  "token": "tep"
  },
  "workday:terex:terexcareers": {
   "ats": "workday",
