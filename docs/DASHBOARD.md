@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2027-01-01 03:54 UTC** · companies polled directly: **2478** (registry 2875) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2027-01-01 04:31 UTC** · companies polled directly: **2478** (registry 2875) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -37,9 +37,8 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 47  | ? | LLNL | [Machine Learning (ML) Bioengineer](https://zapply.jobs/l/d/sr-llnl-3743990016986066?s=gh-new-grad-data-science-jobs-2027) | Livermore, CA | other | not classified as startup | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 46  | ? | UPS | [Data Analytics & Business Intelligence Supervisor - FLEX Location](https://zapply.jobs/l/d/phenom-ups-R26042673?s=gh-new-grad-data-science-jobs-2027) | ATLANTA, Georgia | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 46  | ? | General Atomics | [Research Statistician - Tracking and Estimation Theory](https://zapply.jobs/l/d/brassring-general-atomics-5234901?s=gh-new-grad-data-science-jobs-2027) | Charlottesville, Virginia | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
-| 46  | 29d | Anthropic | [Commercial Counsel, Product Partnerships](https://job-boards.greenhouse.io/anthropic/jobs/5494132008) | San Francisco, CA | New York City, NY | ai_lab | unavailable | no-history | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/anthropic) |
 | 45  | ? | Integra FEC | [Junior Data Scientist](https://zapply.jobs/l/d/greenhouse-integra-5487065008?s=gh-new-grad-data-science-jobs-2027) | Austin, Texas | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 45  | ? | Caterpillar | [Digital Product Owner - Data Analytics](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000387651?s=gh-new-grad-data-science-jobs-2027) | Chicago Illinois | other | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 45  | ? | JPMorgan Chase | [Wealth Management Data Science Associate](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210807735?s=gh-new-grad-data-science-jobs-2027) | Columbus, OH, United States | fintech | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 
-_35 roles shown (score ≥ 45, posted ≤30d)._
+_34 roles shown (score ≥ 45, posted ≤30d)._
