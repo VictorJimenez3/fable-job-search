@@ -1,6 +1,6 @@
 # 🎯 Job Radar — new-grad dashboard
 
-_Last run: **2026-12-31 23:20 UTC** · companies polled directly: **2478** (registry 2875) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
+_Last run: **2027-01-01 00:04 UTC** · companies polled directly: **2478** (registry 2875) · jobs tracked: **100030** · new this run: **3654** · alerts this run: **25**_
 
 Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alerts) after applying — it logs to Notion automatically.
 
@@ -10,8 +10,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 77 ⭐ | ? | Lockheed Martin | [Strategic Operations Research Analyst Associate - Early Career](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477055843?s=gh-new-grad-data-science-jobs-2027) | King of Prussia, PA | other | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 75 ⭐ | 29d | Persimmons.ai | [New Grad: Silicon Design Engineer (AI-Driven)](https://go.vansh.nyc/1OG) | San Jose, CA | ai_lab | early-stage startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 72  | ? | NewsBreak | [Applied AI Engineer, Advertising Agents (New Grad)](https://zapply.jobs/l/d/greenhouse-newsbreak-4700278006?s=gh-new-grad-data-science-jobs-2027) | Mountain View, California,... | other | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
-| 70  | 29d | Scout AI | [New Grad 2027: Software Engineer, Agent Harnessing](https://go.vansh.nyc/1Op) | Sunnyvale, CA | ai_lab | not classified as startup | no-history | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
-| 83 ⭐ | 29d | Honeywell Aerospace | [New Grad 2027: Information Systems, Cyber Engineer & Data Science](https://go.vansh.nyc/1P9) | Remote | other | not classified as startup | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 68  | ? | JND | [\[Entry Level\] Talent & Culture Analyst - HR Strategy, People Analyti](https://zapply.jobs/l/d/breezy-jnd-inc-644f48be89b8?s=gh-new-grad-data-science-jobs-2027) | Plano, Texas | other | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 67  | ? | BMO | [Business and Process Analyst (New or Recent Graduate Opportunity) -  I](https://zapply.jobs/l/d/workday-bmo-external-R260031118?s=gh-new-grad-data-science-jobs-2027) | Chicago, IL, USA | other | unavailable | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 64  | 29d | SpaceX | [AI Tutor, Spanish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946170002?gh_jid=8946170002) | Remote, United States | big_tech | not classified as startup | likely | [Direct company / ATS monitoring](https://job-boards.greenhouse.io/spacex) |
@@ -38,7 +36,6 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 49  | ? | Pfizer | [Data Science Associate, Global Commercial Analytics](https://zapply.jobs/l/d/workday-pfizer-pfizercareers-4968708?s=gh-new-grad-data-science-jobs-2027) | United States - New York - New... | healthtech | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 49  | ? | JND | [\[Entry Level\] Business Analyst 1 - Korean Bilingual Service Partner ](https://zapply.jobs/l/d/breezy-jnd-inc-46a94cfabd48?s=gh-new-grad-jobs-2027) | Plano, Texas | other | unavailable | likely | [Zapply new-grad jobs PM board](https://github.com/zapplyjobs/New-Grad-Jobs-2027) |
 | 48  | ? | Berkshire Hathaway Energy | [Mgr, Data Science](https://zapply.jobs/l/d/oracle-berkshire-hathaway-energy-10006112?s=gh-new-grad-data-science-jobs-2027) | Des Moines, IA, United States | other | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
-| 48  | 29d | Qualcomm | [Machine Learning Engineer](https://go.vansh.nyc/1P8) | San Diego, CA | big_tech | unavailable | likely | [Vansh New-Grad-2026](https://github.com/vanshb03/New-Grad-2026) |
 | 47  | ? | Tower Research Capital | [Quantitative Researcher, Deep Learning](https://zapply.jobs/l/d/greenhouse-towerresearchcapital-8435162?s=gh-new-grad-data-science-jobs-2027) | New York, Chicago | fintech | unavailable | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 47  | ? | LLNL | [Machine Learning (ML) Bioengineer](https://zapply.jobs/l/d/sr-llnl-3743990016986066?s=gh-new-grad-data-science-jobs-2027) | Livermore, CA | other | not classified as startup | no-history | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 47  | 29d | Cone Health | [Data Analyst - Heartcare](https://careers.conehealth.com/us/en/job/JR157595) | Greensboro, NC | healthtech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
@@ -50,4 +47,4 @@ Check the box on the [alert issue](../../issues?q=is%3Aissue+label%3Aradar-alert
 | 45  | ? | JPMorgan Chase | [Wealth Management Data Science Associate](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210807735?s=gh-new-grad-data-science-jobs-2027) | Columbus, OH, United States | fintech | not classified as startup | likely | [Zapply new-grad data science / ML board](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) |
 | 45  | 29d | Affirm | [Software Engineer 1 - Fullstack - Disputes Platform](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote in USA | fintech | not classified as startup | likely | [SimplifyJobs New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions) |
 
-_43 roles shown (score ≥ 45, posted ≤30d)._
+_40 roles shown (score ≥ 45, posted ≤30d)._
